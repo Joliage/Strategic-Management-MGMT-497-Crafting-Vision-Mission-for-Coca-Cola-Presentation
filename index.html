@@ -1,0 +1,2289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Strategic Management MGMT 497 — Coca-Cola Vision &amp; Mission</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#160d06;
+    --bg2:#1e130a;
+    --panel:rgba(255,255,255,.045);
+    --panel-2:rgba(255,255,255,.075);
+    --line:rgba(247,210,170,.16);
+    --line-2:rgba(247,210,170,.28);
+    --text:#fdf6ee;
+    --muted:#e0c7b1;
+    --soft:#b3927a;
+    --orange:#ED7014;
+    --orange-2:#FF9438;
+    --amber:#F7B340;
+    --orange-soft:rgba(237,112,20,.16);
+    --orange-glow:rgba(237,112,20,.45);
+    --green:#46C58B;
+    --green-soft:rgba(70,197,139,.16);
+    --red:#FF6B5A;
+    --red-soft:rgba(255,107,90,.16);
+    --teal:#3FB6C9;
+    --radius:14px;
+    --radius-sm:9px;
+    --shadow:0 26px 64px rgba(0,0,0,.5);
+    --ff-disp:"Space Grotesk", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+    --ff-body:"Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;margin:0;overflow:hidden;}
+  body{
+    font-family:var(--ff-body);
+    color:var(--text);
+    background:
+      radial-gradient(circle at 16% -4%, rgba(237,112,20,.20), transparent 40%),
+      radial-gradient(circle at 92% 6%, rgba(247,179,64,.13), transparent 34%),
+      radial-gradient(circle at 80% 100%, rgba(237,112,20,.10), transparent 42%),
+      linear-gradient(150deg, #160d06 0%, #1e130a 52%, #120a05 100%);
+  }
+  button{font:inherit;color:inherit;cursor:pointer;}
+  select{font:inherit;}
+
+  /* ---------- deck shell ---------- */
+  .deck{height:100vh;display:grid;grid-template-rows:1fr auto;}
+  .slides{position:relative;min-height:0;}
+  .slide{
+    position:absolute;inset:0;
+    padding:clamp(20px,3.4vw,52px);
+    display:flex;flex-direction:column;gap:18px;
+    opacity:0;pointer-events:none;
+    transform:translateX(34px) scale(.99);
+    transition:opacity .3s ease, transform .3s ease;
+    overflow-y:auto;
+  }
+  .slide.active{opacity:1;pointer-events:auto;transform:translateX(0) scale(1);}
+  .slide::-webkit-scrollbar{width:9px;height:9px;}
+  .slide::-webkit-scrollbar-thumb{background:rgba(237,112,20,.4);border-radius:20px;}
+
+  .slide-head{
+    display:flex;align-items:flex-start;justify-content:space-between;gap:22px;
+    border-bottom:1px solid var(--line);padding-bottom:14px;
+  }
+  .kicker{
+    margin:0 0 8px;color:var(--orange-2);font-family:var(--ff-disp);
+    font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+    display:flex;align-items:center;gap:9px;
+  }
+  .kicker::before{content:"";width:22px;height:2px;background:var(--orange);border-radius:2px;}
+  h1,h2,h3,h4{margin:0;font-family:var(--ff-disp);letter-spacing:-.01em;line-height:1.02;}
+  h1{font-size:clamp(36px,6vw,72px);max-width:16ch;font-weight:700;}
+  h2{font-size:clamp(26px,3.6vw,46px);font-weight:600;}
+  h3{font-size:clamp(17px,1.7vw,22px);font-weight:600;}
+  h4{font-size:clamp(14px,1.2vw,16px);font-weight:600;letter-spacing:.02em;}
+  p{margin:0;color:var(--muted);font-size:clamp(14px,1.18vw,17px);line-height:1.5;}
+  .slide-no{color:var(--soft);font-family:var(--ff-disp);font-weight:600;font-size:14px;white-space:nowrap;padding-top:4px;}
+
+  .content{flex-shrink:0;display:grid;gap:16px;align-content:start;}
+  .center{margin-block:auto;}
+  .two{grid-template-columns:1fr 1fr;}
+  .three{grid-template-columns:repeat(3,1fr);}
+  .four{grid-template-columns:repeat(4,1fr);}
+  .wide-left{grid-template-columns:1.15fr .85fr;}
+  .wide-right{grid-template-columns:.85fr 1.15fr;}
+  @media(max-width:880px){
+    .two,.three,.four,.wide-left,.wide-right{grid-template-columns:1fr;}
+  }
+
+  .panel{
+    border:1px solid var(--line);background:var(--panel);
+    border-radius:var(--radius);padding:clamp(14px,1.8vw,24px);min-width:0;
+    box-shadow:var(--shadow);
+  }
+  .panel.tight{padding:clamp(12px,1.3vw,18px);}
+  .panel.glow{box-shadow:0 0 0 1px rgba(237,112,20,.18), 0 26px 64px rgba(0,0,0,.5);}
+  .panel h3{margin-bottom:9px;color:var(--text);}
+  .panel h4{margin-bottom:7px;color:var(--orange-2);text-transform:uppercase;letter-spacing:.08em;}
+  .panel p + p{margin-top:9px;}
+  .a-orange{border-color:rgba(237,112,20,.5);}
+  .a-amber{border-color:rgba(247,179,64,.5);}
+  .a-green{border-color:rgba(70,197,139,.5);}
+  .a-red{border-color:rgba(255,107,90,.5);}
+  .a-teal{border-color:rgba(63,182,201,.5);}
+
+  /* ---------- hero ---------- */
+  .hero-wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:center;margin:auto 0;}
+  @media(max-width:880px){.hero-wrap{grid-template-columns:1fr;}}
+  .brand-mark{
+    display:inline-flex;align-items:center;gap:12px;margin-bottom:22px;
+    font-family:var(--ff-disp);font-weight:600;letter-spacing:.04em;
+  }
+  .brand-dot{
+    width:42px;height:42px;border-radius:50%;
+    background:radial-gradient(circle at 32% 30%, var(--orange-2), var(--orange) 60%, #b8530c);
+    box-shadow:0 0 26px var(--orange-glow);display:grid;place-items:center;
+    color:#fff;font-weight:700;font-size:19px;
+  }
+  .hero-sub{font-size:clamp(15px,1.4vw,19px);max-width:50ch;margin-top:18px;}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px;}
+  .pill{
+    border:1px solid var(--line-2);background:rgba(255,255,255,.05);
+    border-radius:999px;padding:8px 14px;color:var(--text);font-size:13px;font-weight:600;
+  }
+  .pill.solid{background:var(--orange-soft);border-color:rgba(237,112,20,.5);color:var(--orange-2);}
+  .hero-card{
+    border:1px solid var(--line);border-radius:var(--radius);
+    background:linear-gradient(160deg, rgba(237,112,20,.12), rgba(255,255,255,.02));
+    padding:24px;box-shadow:var(--shadow);
+  }
+  .hero-card h4{color:var(--orange-2);text-transform:uppercase;letter-spacing:.1em;margin-bottom:14px;}
+  .stat-row{display:grid;gap:14px;}
+  .stat{display:grid;gap:2px;}
+  .stat b{font-family:var(--ff-disp);font-size:clamp(26px,3vw,38px);font-weight:700;color:var(--text);line-height:1;}
+  .stat span{color:var(--muted);font-size:13px;}
+
+  /* ---------- lists ---------- */
+  .list{display:grid;gap:11px;margin:0;padding:0;list-style:none;}
+  .list li{position:relative;padding-left:22px;color:var(--muted);line-height:1.5;font-size:clamp(14px,1.1vw,16px);}
+  .list li b{color:var(--text);font-weight:700;}
+  .list li::before{content:"";position:absolute;left:2px;top:.5em;width:8px;height:8px;border-radius:2px;background:var(--orange);box-shadow:0 0 12px var(--orange-glow);}
+  .list.green li::before{background:var(--green);box-shadow:0 0 12px var(--green-soft);}
+  .list.red li::before{background:var(--red);box-shadow:0 0 12px var(--red-soft);}
+  .list.check li::before{content:"✓";top:0;left:0;width:auto;height:auto;background:none;box-shadow:none;color:var(--green);font-weight:800;}
+
+  .big-num{display:block;font-family:var(--ff-disp);font-size:clamp(28px,4vw,52px);font-weight:700;line-height:1;color:var(--orange-2);margin-bottom:6px;}
+  .label{color:var(--muted);font-size:14px;line-height:1.35;}
+  .lead{font-size:clamp(16px,1.4vw,20px);color:var(--text);line-height:1.5;}
+  .quote{font-family:var(--ff-disp);font-size:clamp(18px,2vw,28px);line-height:1.3;color:var(--text);font-weight:500;}
+  .quote .q-mark{color:var(--orange);}
+  .src{color:var(--soft);font-size:12.5px;margin-top:10px;font-style:italic;}
+
+  .tag{display:inline-block;border:1px solid var(--line-2);border-radius:999px;padding:4px 11px;font-size:12px;font-weight:600;color:var(--orange-2);background:var(--orange-soft);}
+  .num-badge{
+    display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;
+    background:var(--orange-soft);border:1px solid rgba(237,112,20,.45);
+    color:var(--orange-2);font-family:var(--ff-disp);font-weight:700;font-size:15px;flex:none;
+  }
+  .step-row{display:flex;align-items:flex-start;gap:13px;}
+  .step-row + .step-row{margin-top:13px;}
+  .step-row p{margin-top:3px;}
+
+  /* ---------- comprehensive model strip ---------- */
+  .model-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+  .model-box{
+    border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px;
+    background:rgba(255,255,255,.04);position:relative;text-align:center;min-height:96px;
+    display:grid;align-content:center;gap:5px;
+  }
+  .model-box.on{border-color:var(--orange);background:var(--orange-soft);box-shadow:0 0 24px rgba(237,112,20,.22);}
+  .model-box b{font-family:var(--ff-disp);color:var(--text);font-size:15px;}
+  .model-box span{color:var(--muted);font-size:12.5px;}
+  .model-box.on b{color:var(--orange-2);}
+
+  /* ---------- interactive tool shell ---------- */
+  .tool{border:1px solid var(--line-2);border-radius:var(--radius);background:linear-gradient(160deg, rgba(237,112,20,.07), rgba(255,255,255,.018));box-shadow:var(--shadow);padding:clamp(14px,1.8vw,22px);display:grid;gap:14px;min-height:0;}
+  .tool-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+  .tool-head .live{display:inline-flex;align-items:center;gap:7px;color:var(--orange-2);font-family:var(--ff-disp);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;}
+  .tool-head .live::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 0 var(--orange-glow);animation:pulse 1.9s infinite;}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(237,112,20,.5);}70%{box-shadow:0 0 0 9px rgba(237,112,20,0);}100%{box-shadow:0 0 0 0 rgba(237,112,20,0);}}
+  .hint{color:var(--soft);font-size:13px;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    border:1px solid var(--line-2);border-radius:999px;background:rgba(255,255,255,.05);
+    padding:8px 14px;color:var(--muted);font-size:13.5px;font-weight:600;transition:all .2s ease;
+  }
+  .chip:hover{border-color:var(--orange);color:var(--text);}
+  .chip.active{background:var(--orange-soft);border-color:var(--orange);color:var(--orange-2);box-shadow:0 0 18px rgba(237,112,20,.2);}
+
+  .btn{
+    border:1px solid var(--line-2);background:rgba(255,255,255,.06);border-radius:999px;
+    padding:9px 16px;color:var(--text);font-weight:600;font-size:13.5px;transition:all .18s ease;
+  }
+  .btn:hover{border-color:var(--orange);box-shadow:0 0 18px rgba(237,112,20,.18);}
+  .btn.primary{background:linear-gradient(120deg,var(--orange),var(--orange-2));border-color:transparent;color:#1a0c03;font-weight:700;}
+  .btn.primary:hover{filter:brightness(1.08);}
+  .btn.ghost{background:transparent;}
+  .btn-row{display:flex;flex-wrap:wrap;gap:9px;align-items:center;}
+
+  /* statement display box */
+  .stmt{
+    border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:var(--radius-sm);
+    background:rgba(0,0,0,.22);padding:16px 18px;color:var(--text);
+    font-size:clamp(15px,1.35vw,19px);line-height:1.55;font-family:var(--ff-disp);font-weight:400;
+  }
+  .stmt small{display:block;color:var(--soft);font-family:var(--ff-body);font-size:12.5px;margin-top:9px;font-style:italic;}
+  mark{background:var(--orange-soft);color:var(--orange-2);border-radius:4px;padding:1px 4px;font-weight:600;transition:background .2s ease;}
+  mark.hl{background:rgba(237,112,20,.42);color:#fff;box-shadow:0 0 14px rgba(237,112,20,.4);}
+
+  /* criterion cards (5-of-5) */
+  .crit-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;}
+  @media(max-width:760px){.crit-grid{grid-template-columns:repeat(2,1fr);}}
+  .crit{
+    border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px;background:rgba(255,255,255,.03);
+    display:grid;gap:6px;align-content:start;transition:all .25s ease;opacity:.55;
+  }
+  .crit .ico{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;background:rgba(255,255,255,.07);color:var(--soft);font-weight:800;font-size:14px;}
+  .crit b{font-family:var(--ff-disp);font-size:14px;color:var(--text);}
+  .crit span{color:var(--muted);font-size:12px;line-height:1.35;}
+  .crit.met{opacity:1;border-color:var(--green);background:var(--green-soft);}
+  .crit.met .ico{background:var(--green);color:#06251a;}
+  .crit.miss{opacity:1;border-color:rgba(255,107,90,.4);}
+  .crit.miss .ico{background:var(--red-soft);color:var(--red);}
+
+  .score-box{display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
+  .score-ring{font-family:var(--ff-disp);font-weight:700;font-size:clamp(30px,4vw,46px);color:var(--orange-2);line-height:1;}
+  .score-ring small{font-size:.5em;color:var(--soft);}
+  .verdict{font-size:14.5px;color:var(--muted);max-width:55ch;}
+  .verdict b{color:var(--text);}
+
+  /* component chips (9 components) */
+  .comp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+  @media(max-width:760px){.comp-grid{grid-template-columns:repeat(2,1fr);}}
+  .comp{
+    border:1px solid var(--line);border-radius:var(--radius-sm);padding:10px 12px;background:rgba(255,255,255,.03);
+    display:flex;align-items:center;gap:9px;transition:all .2s ease;opacity:.5;font-size:13px;
+  }
+  .comp .dot{width:9px;height:9px;border-radius:50%;background:var(--soft);flex:none;}
+  .comp b{font-family:var(--ff-disp);font-weight:600;color:var(--text);font-size:13px;}
+  .comp.on{opacity:1;border-color:var(--green);background:var(--green-soft);cursor:pointer;}
+  .comp.on .dot{background:var(--green);box-shadow:0 0 10px rgba(70,197,139,.6);}
+  .comp.on:hover{border-color:var(--orange);background:var(--orange-soft);}
+  .comp.off{opacity:.62;}
+  .comp.off .dot{background:var(--red);}
+  .comp .n{font-family:var(--ff-disp);color:var(--soft);font-size:11px;margin-left:auto;}
+
+  /* quiz */
+  .quiz-card{border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(0,0,0,.2);padding:18px;display:grid;gap:14px;min-height:150px;}
+  .quiz-q{font-family:var(--ff-disp);font-size:clamp(16px,1.6vw,22px);color:var(--text);line-height:1.35;}
+  .quiz-choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  @media(max-width:600px){.quiz-choices{grid-template-columns:1fr;}}
+  .choice{border:1px solid var(--line-2);border-radius:var(--radius-sm);background:rgba(255,255,255,.05);padding:13px;font-family:var(--ff-disp);font-weight:600;font-size:14.5px;text-align:center;transition:all .18s ease;}
+  .choice:hover:not(:disabled){border-color:var(--orange);color:var(--text);}
+  .choice.correct{background:var(--green-soft);border-color:var(--green);color:#bff3da;}
+  .choice.wrong{background:var(--red-soft);border-color:var(--red);color:#ffd2cc;}
+  .choice:disabled{cursor:default;}
+  .feedback{font-size:14px;line-height:1.45;color:var(--muted);min-height:20px;}
+  .feedback.correct{color:#9fe9c6;}
+  .feedback.wrong{color:#ffb3a9;}
+  .quiz-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--soft);font-size:13px;}
+  .scorepill{font-family:var(--ff-disp);font-weight:700;color:var(--orange-2);}
+  .progress-track{height:7px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;flex:1;min-width:120px;}
+  .progress-track i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--amber));width:0;transition:width .3s ease;}
+
+  /* rank challenge */
+  .rank-list{display:grid;gap:8px;}
+  .rank-item{display:flex;align-items:center;gap:11px;border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(255,255,255,.035);padding:10px 13px;transition:all .18s ease;}
+  .rank-item:hover{border-color:var(--orange);}
+  .rank-item.picked{border-color:var(--orange);background:var(--orange-soft);}
+  .rank-item.correct{border-color:var(--green);background:var(--green-soft);}
+  .rank-pos{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:rgba(255,255,255,.07);color:var(--soft);font-family:var(--ff-disp);font-weight:700;flex:none;font-size:14px;}
+  .rank-item.picked .rank-pos,.rank-item.correct .rank-pos{background:var(--orange);color:#1a0c03;}
+  .rank-item.correct .rank-pos{background:var(--green);color:#06251a;}
+  .rank-name{font-family:var(--ff-disp);font-weight:600;color:var(--text);font-size:14.5px;}
+  .rank-why{color:var(--soft);font-size:12.5px;margin-left:auto;text-align:right;max-width:42%;}
+
+  /* svg charts */
+  .chart-wrap{position:relative;width:100%;}
+  svg.chart{width:100%;height:auto;display:block;overflow:visible;}
+  .bar-bg{fill:rgba(255,255,255,.05);}
+  .axis-txt{fill:var(--muted);font-size:12px;font-family:var(--ff-body);}
+  .axis-txt.name{fill:var(--text);font-weight:600;font-size:13px;}
+  .val-txt{fill:var(--text);font-weight:700;font-size:13px;font-family:var(--ff-disp);}
+  .grid-line{stroke:rgba(255,255,255,.08);stroke-width:1;}
+
+  .insight{
+    border:1px solid var(--line-2);border-left:4px solid var(--orange);border-radius:var(--radius-sm);
+    background:var(--orange-soft);padding:12px 15px;color:var(--text);font-size:14px;line-height:1.45;min-height:24px;
+  }
+  .insight b{color:var(--orange-2);}
+
+  /* stakeholder map */
+  .stake-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:14px;align-items:center;}
+  @media(max-width:760px){.stake-wrap{grid-template-columns:1fr;}}
+  .stake-node{cursor:pointer;transition:all .2s ease;}
+  .stake-info{border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(0,0,0,.2);padding:16px;min-height:150px;display:grid;gap:8px;align-content:start;}
+  .stake-info h4{color:var(--orange-2);font-size:16px;text-transform:none;letter-spacing:0;}
+  .stake-info .claim{color:var(--text);font-size:14.5px;line-height:1.45;}
+  .stake-info .conflict{color:var(--muted);font-size:13px;line-height:1.4;border-top:1px solid var(--line);padding-top:9px;}
+
+  /* before/after */
+  .ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  @media(max-width:760px){.ba-grid{grid-template-columns:1fr;}}
+  .ba-col{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:rgba(255,255,255,.03);}
+  .ba-col.after{border-color:rgba(70,197,139,.45);background:var(--green-soft);}
+  .ba-col .tagh{font-family:var(--ff-disp);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px;}
+  .ba-col.before .tagh{color:var(--red);}
+  .ba-col.after .tagh{color:var(--green);}
+
+  /* mission builder */
+  .build-row{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;}
+  @media(max-width:600px){.build-row{grid-template-columns:1fr;}}
+  .build-row + .build-row{margin-top:8px;}
+  .build-lab{font-family:var(--ff-disp);font-weight:600;font-size:13px;color:var(--text);display:flex;align-items:center;gap:7px;}
+  .build-lab .k{width:22px;height:22px;border-radius:6px;background:var(--orange-soft);border:1px solid rgba(237,112,20,.4);display:grid;place-items:center;color:var(--orange-2);font-size:11px;font-weight:700;flex:none;}
+  select.build-sel,select.styled{
+    width:100%;border:1px solid var(--line-2);border-radius:var(--radius-sm);background:rgba(20,12,6,.9);
+    color:var(--text);padding:9px 12px;font-size:13.5px;appearance:none;
+    background-image:linear-gradient(45deg,transparent 50%,var(--orange-2) 50%),linear-gradient(135deg,var(--orange-2) 50%,transparent 50%);
+    background-position:calc(100% - 18px) 17px,calc(100% - 13px) 17px;background-size:5px 5px,5px 5px;background-repeat:no-repeat;
+  }
+  select.build-sel:focus,select.styled:focus{outline:none;border-color:var(--orange);}
+  .build-out{border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:var(--radius-sm);background:rgba(0,0,0,.22);padding:15px 17px;color:var(--text);font-size:clamp(14px,1.25vw,17px);line-height:1.55;min-height:64px;}
+  .build-out .ph{color:var(--soft);font-style:italic;}
+  .meter-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+  .meter{display:flex;align-items:center;gap:9px;}
+  .meter b{font-family:var(--ff-disp);font-weight:700;font-size:20px;color:var(--orange-2);}
+  .meter span{color:var(--soft);font-size:12.5px;}
+  .meter.ok b{color:var(--green);}
+  .meter.warn b{color:var(--red);}
+
+  /* takeaway grid */
+  .key-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;}
+  @media(max-width:880px){.key-grid{grid-template-columns:1fr;}}
+  .key-card{border:1px solid var(--line);border-radius:var(--radius);padding:18px;background:rgba(255,255,255,.03);display:grid;gap:8px;align-content:start;}
+  .key-card .kn{font-family:var(--ff-disp);font-weight:700;color:var(--orange);font-size:30px;line-height:1;}
+
+  .ref-list{display:grid;gap:9px;}
+  .ref-list li{display:grid;grid-template-columns:auto 1fr;gap:10px;color:var(--muted);font-size:13.5px;line-height:1.4;}
+  .ref-list li b{color:var(--text);font-family:var(--ff-disp);font-weight:600;}
+
+  /* table */
+  .tbl{width:100%;border-collapse:collapse;font-size:clamp(13px,1.05vw,15px);}
+  .tbl th,.tbl td{text-align:left;border-bottom:1px solid var(--line);padding:9px 11px;vertical-align:middle;}
+  .tbl th{color:var(--orange-2);font-family:var(--ff-disp);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;}
+  .tbl td{color:var(--muted);}
+  .tbl td b{color:var(--text);}
+  .tbl tr:hover td{background:rgba(255,255,255,.025);}
+  .up{color:var(--green);font-weight:700;}
+  .down{color:var(--red);font-weight:700;}
+
+  /* ---------- controls / nav ---------- */
+  .controls{
+    display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;
+    padding:11px clamp(16px,3vw,40px);border-top:1px solid var(--line);
+    background:linear-gradient(0deg, rgba(0,0,0,.28), transparent);
+  }
+  .nav-btn{
+    width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);
+    background:rgba(255,255,255,.05);font-size:18px;display:grid;place-items:center;transition:all .18s ease;
+  }
+  .nav-btn:hover{border-color:var(--orange);background:var(--orange-soft);color:var(--orange-2);box-shadow:0 0 20px rgba(237,112,20,.25);}
+  .nav-mid{display:grid;gap:9px;justify-items:center;}
+  .progress{height:5px;width:min(420px,46vw);border-radius:99px;background:rgba(255,255,255,.09);overflow:hidden;}
+  .progress span{display:block;height:100%;width:4%;background:linear-gradient(90deg,var(--orange),var(--amber));transition:width .3s ease;border-radius:99px;}
+  .dots{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;max-width:min(560px,60vw);}
+  .dot-nav{width:8px;height:8px;border-radius:50%;border:none;background:rgba(255,255,255,.18);transition:all .2s ease;padding:0;}
+  .dot-nav:hover{background:rgba(237,112,20,.6);}
+  .dot-nav.active{background:var(--orange);width:20px;border-radius:99px;box-shadow:0 0 12px var(--orange-glow);}
+  .nav-right{display:flex;align-items:center;gap:12px;}
+  .counter{font-family:var(--ff-disp);color:var(--soft);font-weight:600;font-size:14px;white-space:nowrap;}
+
+  .reduced *{animation:none!important;transition:none!important;}
+
+  /* selected component chip (Mission X-Ray) */
+  .comp.on.sel{border-color:var(--orange);background:var(--orange-soft);box-shadow:0 0 16px rgba(237,112,20,.25);}
+  .comp.on.sel .dot{background:var(--orange);box-shadow:0 0 10px var(--orange-glow);}
+
+  /* Beverage Trend Explorer (Tool 8) */
+  .trend-list{display:grid;gap:8px;}
+  .trend-row{display:grid;grid-template-columns:minmax(140px,1.1fr) 2fr auto;gap:12px;align-items:center;
+    width:100%;text-align:left;border:1px solid var(--line);border-radius:var(--radius-sm);
+    background:rgba(255,255,255,.035);padding:9px 13px;transition:all .18s ease;}
+  .trend-row:hover{border-color:var(--orange);}
+  .trend-row.sel{border-color:var(--orange);background:var(--orange-soft);}
+  .trend-name{font-family:var(--ff-disp);font-weight:600;color:var(--text);font-size:13.5px;}
+  .trend-track{position:relative;height:14px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden;}
+  .trend-fill{position:absolute;left:0;top:0;height:100%;border-radius:99px;transition:width .4s ease;}
+  .trend-fill.pos{background:linear-gradient(90deg,var(--green),#7fe9bd);}
+  .trend-fill.neg{background:linear-gradient(90deg,var(--red),#ff9a8c);}
+  .trend-val{font-family:var(--ff-disp);font-weight:700;font-size:14px;min-width:54px;text-align:right;}
+  @media(max-width:600px){.trend-row{grid-template-columns:1fr auto;}.trend-track{grid-column:1/-1;order:3;}}
+</style>
+</head>
+<body>
+<div class="deck">
+  <main class="slides" id="slides">
+
+<!-- ================= SLIDE 1 : TITLE ================= -->
+<section class="slide active">
+  <header class="slide-head">
+    <div>
+      <p class="kicker">Strategic Management · MGMT 497 · Assignment 2</p>
+    </div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="hero-wrap">
+    <div>
+      <div class="brand-mark"><span class="brand-dot">KO</span> <span>The Coca-Cola Company</span></div>
+      <h1>Crafting Vision &amp; Mission for Coca-Cola</h1>
+      <p class="hero-sub">A live, interactive walkthrough of Chapter&nbsp;2 — Business Vision and Mission — applied to the Coca-Cola Cohesion Case, ending with a rewritten vision and mission that aim for competitive advantage.</p>
+      <div class="hero-meta">
+        <span class="pill solid">Naomie Bambara</span>
+        <span class="pill">Strategic Management</span>
+        <span class="pill">David, 17th Edition</span>
+        <span class="pill">9 interactive tools inside →</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h4>What this deck delivers</h4>
+      <div class="stat-row">
+        <div class="stat"><b>3 Parts</b><span>The Framework · The Company · The Rewrite</span></div>
+        <div class="stat"><b>9 Components</b><span>that build an exemplary mission statement</span></div>
+        <div class="stat"><b>5-of-5</b><span>the test every vision statement must pass</span></div>
+        <div class="stat"><b>Click anything</b><span>every tool runs live — no code required</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 2 : ROADMAP ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Roadmap</p><h2>How we'll move through it</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content three center">
+    <div class="panel a-orange">
+      <span class="tag">Part 1</span>
+      <h3 style="margin:12px 0 8px">The Framework</h3>
+      <p>Chapter&nbsp;2 in full: core values, vision, mission, the 9 components, the 10 characteristics, the 5-of-5 test, stakeholders, and the benefits of getting it right.</p>
+    </div>
+    <div class="panel a-amber">
+      <span class="tag">Part 2</span>
+      <h3 style="margin:12px 0 8px">The Company</h3>
+      <p>The Coca-Cola Cohesion Case: who Coke is, its financial slide, its rivals, and the beverage-industry shift reshaping every strategic decision.</p>
+    </div>
+    <div class="panel a-green">
+      <span class="tag">Part 3</span>
+      <h3 style="margin:12px 0 8px">The Rewrite</h3>
+      <p>The assignment itself: evaluate Coke's current vision and mission, then write improved versions that pass the test and target competitive advantage.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 3 : WHERE V&M FIT ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Part 1 · The Big Picture</p><h2>Vision &amp; mission come first</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content center">
+    <p class="lead">Carefully prepared statements of vision and mission are the recognized <b style="color:var(--orange-2)">first step</b> in strategic management — the foundation every later activity is built on.</p>
+    <div class="model-flow">
+      <div class="model-box on"><b>1 · Vision &amp; Mission</b><span>What do we want to become? What is our business?</span></div>
+      <div class="model-box"><b>2 · Formulate</b><span>Analyze data, choose a clear strategic plan</span></div>
+      <div class="model-box"><b>3 · Implement</b><span>Structure, resources, motivate, attract customers</span></div>
+      <div class="model-box"><b>4 · Evaluate</b><span>Monitor results, correct course, adapt to change</span></div>
+    </div>
+    <div class="insight">Without effective vision and mission statements, a firm's <b>short-term actions can work against its long-term interests.</b> Drucker calls defining the business the "first responsibility of strategists."</div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 4 : CORE VALUES ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Foundation · LO 2.1</p><h2>Core values: our ethical foundation</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content wide-left">
+    <div class="panel a-orange">
+      <h3>What a core values statement does</h3>
+      <p>It declares a firm's commitment to attributes such as integrity, fairness, discipline, equal opportunity, teamwork, accountability, and continuous improvement.</p>
+      <p>Great firms keep core values <b>fixed</b> — they transcend technology shifts, fads, product life cycles, and globalization. If a value is open to change later, it was never a core value.</p>
+      <p class="src">Core values provide the ethical foundation for an excellent vision and mission. (David, Ch. 2)</p>
+    </div>
+    <div class="grid" style="gap:12px">
+      <div class="panel tight"><h4>Disney</h4><p>"To make people happy."</p></div>
+      <div class="panel tight"><h4>LinkedIn (paraphrased)</h4><p>Customers first · relationships matter · be open and honest · demand excellence · take intelligent risks · act like an owner.</p></div>
+      <div class="panel tight"><h4>Coca-Cola — seven words</h4><p>Leadership · collaboration · integrity · accountability · passion · diversity · quality.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 5 : VISION ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Vision · LO 2.2</p><h2>"What do we want to become?"</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content two center">
+    <div class="panel a-orange">
+      <div class="quote"><span class="q-mark">“</span>A vision statement should be short — preferably one sentence — and shaped by as many managers as possible.<span class="q-mark">”</span></div>
+      <p style="margin-top:14px">A clear vision provides the foundation for the mission. Many firms have both, but the <b style="color:var(--orange-2)">vision is established first.</b></p>
+      <p class="src">Vision is the "dreaming piece"; mission is the "doing piece."</p>
+    </div>
+    <div class="panel">
+      <h4>Why a shared vision matters</h4>
+      <ul class="list">
+        <li>Profit alone does not motivate a workforce — people need something that makes them "feel part of something."</li>
+        <li>A shared vision lifts employees out of daily monotony into opportunity, challenge, and belonging.</li>
+        <li>Reuben Mark (ex-Colgate): push <b>one</b> vision globally — keep it simple but elevated.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 6 : 5-OF-5 TEST ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Vision · LO 2.3</p><h2>The 5-of-5 Test</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content center">
+    <p class="lead">Any vision statement that scores <b style="color:var(--orange-2)">5 out of 5</b> on these attributes is exemplary. Harley-Davidson hits all five in just 11 words: <i>"To fulfill dreams through the experiences of motorcycling for all time."</i></p>
+    <div class="crit-grid">
+      <div class="crit met"><div class="ico">1</div><b>Clear</b><span>Reveals the industry and what the firm strives to become</span></div>
+      <div class="crit met"><div class="ico">2</div><b>Futuristic</b><span>States what it aims to become within five years</span></div>
+      <div class="crit met"><div class="ico">3</div><b>Concise</b><span>One sentence in length</span></div>
+      <div class="crit met"><div class="ico">4</div><b>Unique</b><span>Reveals the firm's competitive advantage</span></div>
+      <div class="crit met"><div class="ico">5</div><b>Inspiring</b><span>Motivates readers to support the firm</span></div>
+    </div>
+    <div class="insight">Up next: a live tool where you grade real vision statements — exemplary ones, weak ones, and Coca-Cola's — against all five attributes.</div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 7 : INTERACTIVE 1 — VISION TESTER ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Tool 1 of 9 · Try it</p><h2>Vision Statement 5-of-5 Tester</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content">
+    <div class="tool">
+      <div class="tool-head">
+        <span class="live">Live tool</span>
+        <span class="hint">Tap a statement — the five criteria light up green when met, red when missing.</span>
+      </div>
+      <div class="chips" id="visChips"></div>
+      <div class="stmt" id="visStmt">Pick a vision statement above to begin.</div>
+      <div class="crit-grid" id="visCrit"></div>
+      <div class="score-box">
+        <div class="score-ring" id="visScore">—<small>/5</small></div>
+        <div class="verdict" id="visVerdict">Each card shows whether the statement satisfies that attribute, and why.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 8 : MISSION ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Mission · LO 2.4</p><h2>"What is our business?"</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content wide-right center">
+    <div class="panel a-amber">
+      <h4>Peter Drucker</h4>
+      <div class="quote" style="font-size:clamp(16px,1.7vw,23px)"><span class="q-mark">“</span>Nothing may seem simpler than to know what a company's business is — but the right answer is usually anything but obvious. The answer is the first responsibility of strategists.<span class="q-mark">”</span></div>
+    </div>
+    <div class="panel">
+      <h3>The mission statement</h3>
+      <p>An enduring declaration of purpose that distinguishes one organization from all others — its <b style="color:var(--orange-2)">"reason for being."</b></p>
+      <p>Also called a creed, a statement of purpose, of philosophy, of beliefs, or of business principles. A clear mission is essential before you can set objectives or formulate strategy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 9 : 10 CHARACTERISTICS ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Mission · LO 2.5</p><h2>10 characteristics of an effective mission</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content two">
+    <ul class="list check">
+      <li>Broad in scope — <b>no</b> dollar amounts, numbers, percentages, or ratios</li>
+      <li>Concise — fewer than 100 words</li>
+      <li>Inspiring — arouses positive feelings and moves readers to act</li>
+      <li>Identifies the <b>utility</b> (value) of the firm's products</li>
+      <li>Reveals the firm is socially responsible</li>
+    </ul>
+    <ul class="list check">
+      <li>Reveals the firm is environmentally responsible</li>
+      <li>Includes the nine components</li>
+      <li>Reconciliatory — resolves divergent stakeholder views</li>
+      <li>Enduring, but never cast in stone</li>
+      <li>Attracts customers — written from a customer perspective</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= SLIDE 10 : 9 COMPONENTS ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Mission · LO 2.6</p><h2>The nine components</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content center">
+    <p class="lead">Most scholars agree an exemplary mission statement answers all nine of these — each written from the customer's point of view.</p>
+    <div class="comp-grid">
+      <div class="comp on"><span class="dot"></span><b>1 · Customers</b><span class="n">who we serve</span></div>
+      <div class="comp on"><span class="dot"></span><b>2 · Products / Services</b><span class="n">what we offer</span></div>
+      <div class="comp on"><span class="dot"></span><b>3 · Markets</b><span class="n">where we compete</span></div>
+      <div class="comp on"><span class="dot"></span><b>4 · Technology</b><span class="n">are we current</span></div>
+      <div class="comp on"><span class="dot"></span><b>5 · Survival / Growth / Profit</b><span class="n">financial soundness</span></div>
+      <div class="comp on"><span class="dot"></span><b>6 · Philosophy</b><span class="n">beliefs &amp; values</span></div>
+      <div class="comp on"><span class="dot"></span><b>7 · Distinctive Competence</b><span class="n">our edge</span></div>
+      <div class="comp on"><span class="dot"></span><b>8 · Public Image</b><span class="n">social/community</span></div>
+      <div class="comp on"><span class="dot"></span><b>9 · Employees</b><span class="n">our people</span></div>
+    </div>
+    <div class="insight">The authors rank <b>Distinctive Competence (7)</b> as the single most important — followed by <b>Customers (1)</b>, then <b>Philosophy (6)</b>. You'll test that ranking yourself in Tool 5.</div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 11 : INTERACTIVE 2 — 9-COMPONENT X-RAY ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Tool 2 of 9 · Try it</p><h2>Mission Statement X-Ray</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content">
+    <div class="tool">
+      <div class="tool-head">
+        <span class="live">Live tool</span>
+        <span class="hint">Pick a mission, then click any green component to highlight where it appears in the text.</span>
+      </div>
+      <div class="chips" id="xrayChips"></div>
+      <div class="stmt" id="xrayStmt">Choose a mission statement to scan it for the nine components.</div>
+      <div class="score-box" style="margin:-2px 0 2px">
+        <div class="score-ring" id="xrayCount">—<small>/9</small></div>
+        <div class="verdict" id="xrayVerdict">Components found are green; missing ones are dimmed. More components usually means a stronger statement.</div>
+      </div>
+      <div class="comp-grid" id="xrayComps"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 12 : INTERACTIVE 3 — VISION vs MISSION GAME ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Tool 3 of 9 · Play</p><h2>Vision or Mission? — quick quiz</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content">
+    <div class="tool">
+      <div class="tool-head">
+        <span class="live">Live quiz</span>
+        <span class="hint">Read each statement and decide which document it belongs to. Instant feedback, running score.</span>
+      </div>
+      <div class="quiz-card">
+        <div class="quiz-q" id="quizQ">Loading…</div>
+        <div class="quiz-choices">
+          <button class="choice" id="quizA" data-ans="vision">Vision</button>
+          <button class="choice" id="quizB" data-ans="mission">Mission</button>
+        </div>
+        <div class="feedback" id="quizFeedback">Vision = the dreaming piece ("what do we want to become?"). Mission = the doing piece ("what is our business?").</div>
+        <div class="quiz-meta">
+          <span>Score: <span class="scorepill" id="quizScore">0 / 0</span></span>
+          <div class="progress-track"><i id="quizProg"></i></div>
+          <button class="btn primary" id="quizNext">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 13 : UTILITY ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Mission · Customer perspective</p><h2>Sell the benefit, not the thing</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content wide-left center">
+    <div class="panel a-orange">
+      <div class="quote" style="font-size:clamp(15px,1.5vw,21px)">
+        <span class="q-mark">“</span>Do not offer me <b>shoes</b> — offer me comfort for my feet and the pleasure of walking.<br><br>
+        Do not offer me <b>books</b> — offer me hours of pleasure and the benefit of knowledge.<br><br>
+        Do not offer me <b>things</b> — offer me ideas, emotions, ambience, feelings, and benefits.<span class="q-mark">”</span>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Quality missions name the utility</h4>
+      <ul class="list">
+        <li><b>Verizon</b> → communication, not telephones</li>
+        <li><b>ExxonMobil</b> → energy, not oil &amp; gas</li>
+        <li><b>Union Pacific</b> → transportation, not railroads</li>
+        <li><b>Universal Studios</b> → entertainment, not movies</li>
+      </ul>
+      <p class="src">Customer satisfaction has a strong, positive link to organizational performance.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 14 : RECONCILIATORY ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Mission · Reconciliatory</p><h2>One statement, many stakeholders</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content two center">
+    <div class="panel">
+      <h3>Why a mission must be broad</h3>
+      <p>Stakeholders are everyone with a claim on the firm — and their interests <b style="color:var(--orange-2)">conflict.</b> The general public wants social responsibility; stockholders want profitability.</p>
+      <p>A quality mission is <b>reconciliatory</b>: broad enough to appeal to diverse stakeholders without locking the firm into a single path or stifling creative growth.</p>
+    </div>
+    <div class="panel a-amber">
+      <h4>The expectations pile up</h4>
+      <p>Clean air · jobs · taxes · investment returns · career paths · equal opportunity · benefits · wages · clean water · community services…</p>
+      <p>They can number in the thousands — and none can be pursued with equal emphasis. The next tool lets you click each stakeholder to see what they really want.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 15 : INTERACTIVE 4 — STAKEHOLDER MAP ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Tool 4 of 9 · Explore</p><h2>Stakeholder Reconciliation Map</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content">
+    <div class="tool">
+      <div class="tool-head">
+        <span class="live">Live map</span>
+        <span class="hint">Click any orbiting stakeholder to reveal its main claim — and where it collides with another's.</span>
+      </div>
+      <div class="stake-wrap">
+        <div id="stakeSvg"></div>
+        <div class="stake-info" id="stakeInfo">
+          <h4>Select a stakeholder</h4>
+          <p class="claim">The mission sits at the center. Every group around it pulls in a different direction — a reconciliatory mission has to hold them together.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 16 : BENEFITS ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Mission · LO 2.7</p><h2>Why clear statements pay off</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content center">
+    <p class="lead">A meta-analysis of 20 years of research found a <b style="color:var(--green)">positive relationship</b> between mission statements and financial performance.</p>
+    <div class="content three" style="gap:13px;padding:0">
+      <div class="panel tight"><h4>Clarity</h4><p>Everyone understands the firm's purpose and reason for being.</p></div>
+      <div class="panel tight"><h4>Prioritize</h4><p>A basis for ranking internal &amp; external factors and forming strategy.</p></div>
+      <div class="panel tight"><h4>Allocate</h4><p>A basis for distributing resources where they matter most.</p></div>
+      <div class="panel tight"><h4>Organize</h4><p>Departments and activities align around a common purpose.</p></div>
+      <div class="panel tight"><h4>Resolve conflict</h4><p>Divergent views among managers surface — and get settled.</p></div>
+      <div class="panel tight"><h4>Project worth</h4><p>Signals an organized, motivated firm worthy of investment.</p></div>
+    </div>
+    <div class="insight">A cautionary tale: <b>W. T. Grant</b> never resolved whether it wanted to be Kmart or J. C. Penney — it tried to be both, and that unresolved mission helped drive it into liquidation.</div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 17 : PROCESS ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Mission · The process</p><h2>How great statements get built</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content wide-left center">
+    <div class="panel">
+      <div class="step-row"><span class="num-badge">1</span><div><h4 style="color:var(--orange-2)">Read &amp; reflect</h4><p>Managers study background articles on vision and mission.</p></div></div>
+      <div class="step-row"><span class="num-badge">2</span><div><h4 style="color:var(--orange-2)">Draft individually</h4><p>Each manager writes their own version first.</p></div></div>
+      <div class="step-row"><span class="num-badge">3</span><div><h4 style="color:var(--orange-2)">Merge</h4><p>A facilitator combines the drafts into one document.</p></div></div>
+      <div class="step-row"><span class="num-badge">4</span><div><h4 style="color:var(--orange-2)">Revise together</h4><p>Additions, deletions, and edits until the group commits.</p></div></div>
+    </div>
+    <div class="panel a-orange">
+      <h3>From agreement to an emotional bond</h3>
+      <p>Involvement creates commitment. When the process works, it forges an <b style="color:var(--orange-2)">"emotional bond"</b> and a "sense of mission" among employees and customers.</p>
+      <p>Intellectual agreement on strategy isn't enough — an emotional bond is what turns commitment into action and puts salespeople "on a mission."</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 18 : INTERACTIVE 5 — RANK COMPONENTS ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Tool 5 of 9 · Exercise 2F</p><h2>Rank the Top 3 Components</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content">
+    <div class="tool">
+      <div class="tool-head">
+        <span class="live">Live challenge</span>
+        <span class="hint">Click components in order of importance — 1st, then 2nd, then 3rd — then reveal the authors' answer.</span>
+      </div>
+      <div class="rank-list" id="rankList"></div>
+      <div class="btn-row">
+        <button class="btn primary" id="rankReveal">Reveal experts' ranking</button>
+        <button class="btn ghost" id="rankReset">Reset</button>
+        <span class="hint" id="rankResult"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 19 : SECTION TRANSITION → THE COMPANY ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Part 2 · The Company</p></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="hero-wrap">
+    <div>
+      <div class="brand-mark"><span class="brand-dot">KO</span><span>Cohesion Case</span></div>
+      <h1>Now meet the company behind the case</h1>
+      <p class="hero-sub">The framework only matters when it touches a real firm. The Coca-Cola Cohesion Case gives us a company under pressure — declining revenues, a shifting industry, and a vision and mission ripe for a rewrite.</p>
+      <div class="hero-meta">
+        <span class="pill solid">World's largest beverage firm</span>
+        <span class="pill">200+ countries</span>
+        <span class="pill">Revenues falling for ~a decade</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h4>The tension in one line</h4>
+      <div class="stat-row">
+        <div class="stat"><b>−15%</b><span>revenue change, 2016 → 2017</span></div>
+        <div class="stat"><b>−81%</b><span>net income change, same year</span></div>
+        <div class="stat"><b>+5%</b><span>annual growth shareholders expect — every year</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 20 : MEET COCA-COLA ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Company · Overview</p><h2>Meet Coca-Cola</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content wide-right center">
+    <div class="grid two" style="gap:12px">
+      <div class="panel tight"><span class="big-num">500+</span><span class="label">nonalcoholic brands marketed</span></div>
+      <div class="panel tight"><span class="big-num">200+</span><span class="label">countries served</span></div>
+      <div class="panel tight"><span class="big-num">21</span><span class="label">billion-dollar brands (19 in low/no-sugar)</span></div>
+      <div class="panel tight"><span class="big-num">4 of 5</span><span class="label">top global beverages are Coke's</span></div>
+    </div>
+    <div class="panel a-orange">
+      <h3>The world's largest beverage company</h3>
+      <p>Headquartered in Atlanta, Coca-Cola is the largest producer and distributor of beverages on Earth. Four of the five best-selling beverages globally are Coke products: <b>Coca-Cola, Diet Coke, Fanta, and Sprite.</b></p>
+      <p>The portfolio reaches far beyond soda — Dasani, Powerade, Simply, Honest Tea, Gold Peak, Smartwater — yet the company's revenues have fallen for nearly a decade.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 21 : HISTORY ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Company · History</p><h2>From a pharmacist's syrup to a global icon</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content three center">
+    <div class="panel"><h4>1886 · The invention</h4><p>Pharmacist John Pemberton creates the flagship Coca-Cola formula.</p></div>
+    <div class="panel"><h4>1889 · The model</h4><p>A franchised system begins: Coke makes the syrup concentrate; independent bottlers hold exclusive territories worldwide.</p></div>
+    <div class="panel a-orange"><h4>1931 · The Santa</h4><p>Coke hires Haddon Sundblom — using Clement Clark Moore's 1822 poem — to paint the warm, red-suited Santa Claus that reshaped the world's image of him.</p></div>
+    <div class="panel"><h4>2010 · A milestone</h4><p>The first brand to exceed €1 billion in annual UK grocery sales.</p></div>
+    <div class="panel"><h4>2018 · A refresh</h4><p>A slimmer Diet Coke can plus four flavors — mango, cherry, blood orange, ginger lime — chasing millennials after testing 30+ flavors.</p></div>
+    <div class="panel a-green"><h4>2018 · Sustainability</h4><p>"World Without Waste" launches, answering critics over the 110 million plastic bottles Coke produces yearly.</p></div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 22 : COKE'S CURRENT V/M ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Company · As-is statements</p><h2>Coke's core values, vision &amp; mission today</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content three">
+    <div class="panel a-orange">
+      <h4>Core values · 7 words</h4>
+      <p>Leadership · collaboration · integrity · accountability · passion · diversity · quality.</p>
+    </div>
+    <div class="panel a-amber">
+      <h4>Vision · the six P's</h4>
+      <p><b>People:</b> a workplace that inspires people to be their best.<br><b>Portfolio:</b> brands that satisfy consumer desires.<br><b>Partners:</b> nurture customers and suppliers.<br><b>Planet:</b> a responsible, sustainable citizen.<br><b>Profit:</b> maximize long-term shareholder return.<br><b>Productivity:</b> be effective, lean, fast-moving.</p>
+    </div>
+    <div class="panel">
+      <h4>Mission</h4>
+      <div class="quote" style="font-size:clamp(15px,1.5vw,20px)"><span class="q-mark">“</span>To refresh the world; to create moments of optimism and happiness; to provide value and make a difference.<span class="q-mark">”</span></div>
+      <p class="src">Unchanged for more than a decade — a prime candidate for the rewrite in Part 3.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 23 : FINANCIAL POSITION ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Company · Financial slide</p><h2>The numbers are flashing red</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content two center">
+    <div class="panel a-red">
+      <h3>A year of decline (2016 → 2017)</h3>
+      <ul class="list red">
+        <li>Revenues fell <b>15%</b> — $41.8B down to $35.4B</li>
+        <li>Net income collapsed <b>~81%</b> — to roughly $1.25B</li>
+        <li>Revenues have declined nearly every year for a decade</li>
+        <li>Diet-soda sales are down a combined 34% since 2005</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>And the balance sheet tells on itself</h3>
+      <ul class="list">
+        <li>Paid <b>$5B</b> in dividends on only <b>$1.28B</b> of net income — effectively borrowing to pay shareholders</li>
+        <li>Bought back $3.7B of its own stock</li>
+        <li>Paid-in capital jumped 89%; long-term debt keeps creeping up</li>
+      </ul>
+      <p class="src">Next: an explorer to compare each income-statement line year over year.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 24 : INTERACTIVE 6 — FINANCIAL EXPLORER ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Tool 6 of 9 · Explore the data</p><h2>Coke Income-Statement Explorer</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content">
+    <div class="tool">
+      <div class="tool-head">
+        <span class="live">Live data · Exhibit 1</span>
+        <span class="hint">Tap any line item to compare 2016 vs 2017 and see the percentage change.</span>
+      </div>
+      <div class="chips" id="finChips"></div>
+      <div class="chart-wrap" id="finChart"></div>
+      <div class="insight" id="finInsight">Most lines fell — but watch what happened to Tax and Interest Expense.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 25 : SEGMENTS ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Company · Operating segments</p><h2>Where the money is made</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content wide-left center">
+    <div class="panel">
+      <table class="tbl">
+        <thead><tr><th>Segment (2017)</th><th>Revenue</th><th>Operating income</th></tr></thead>
+        <tbody>
+          <tr><td><b>North America</b></td><td>$10.6B</td><td>$2.58B</td></tr>
+          <tr><td>Europe, M.E. &amp; Africa</td><td>$7.4B</td><td>$3.65B</td></tr>
+          <tr><td>Asia Pacific</td><td>$5.2B</td><td>$2.16B</td></tr>
+          <tr><td>Latin America</td><td>$4.0B</td><td class="up">$2.21B ↑</td></tr>
+          <tr><td>Bottling Investments</td><td>$10.6B</td><td class="down">−$1.12B</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="panel a-orange">
+      <h3>Read the map</h3>
+      <ul class="list">
+        <li>North America drives <b>~30%</b> of revenue and <b>~34%</b> of operating income</li>
+        <li>The USA is just <b>19%</b> of cases sold; 81% of volume is international</li>
+        <li>Only <b>Latin America</b> grew its operating income in 2017</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 26 : COMPETITORS ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Company · Rivals</p><h2>Who Coke is up against</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content three center">
+    <div class="panel a-orange"><h4>PepsiCo</h4><p>The primary rival — but earns ~60% of revenue from <b>food &amp; snacks</b> (Frito-Lay, Quaker), giving it a diversification Coke lacks.</p></div>
+    <div class="panel a-amber"><h4>Dr Pepper Snapple</h4><p>The #3 soft-drink maker — and in 2018 acquired by <b>Keurig</b>, aiming the new giant directly at Coke and Starbucks.</p></div>
+    <div class="panel"><h4>Monster Beverage</h4><p>Energy-drink leader. Coke <b>owns 16.7%</b> and swapped its energy brands to Monster for Monster's non-energy lines.</p></div>
+    <div class="panel"><h4>Nestlé</h4><p>Bottled-water powerhouse (Pure Life, Poland Spring) riding the water boom.</p></div>
+    <div class="panel"><h4>Groupe Danone</h4><p>World's #1 yogurt maker; #2 in bottled water (Evian), targeting health-conscious consumers.</p></div>
+    <div class="panel"><h4>Suntory</h4><p>A global beverage rival rounding out an increasingly crowded field.</p></div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 27 : INTERACTIVE 7 — RIVALS DASHBOARD ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Tool 7 of 9 · Compare</p><h2>Coke vs. Rivals Dashboard</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content">
+    <div class="tool">
+      <div class="tool-head">
+        <span class="live">Live data · Exhibit 10</span>
+        <span class="hint">Switch the metric to see how Coca-Cola stacks up against Dr Pepper Snapple and PepsiCo. The leader is highlighted.</span>
+      </div>
+      <div class="chips" id="rivChips"></div>
+      <div class="chart-wrap" id="rivChart"></div>
+      <div class="insight" id="rivInsight">Coke leads on market value — but the rankings flip when you switch metrics.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 28 : INDUSTRY SHIFT ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Company · Industry</p><h2>The ground is moving under soda</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content three center">
+    <div class="panel a-green"><h4>Water won</h4><p>In 2016, bottled water passed carbonated soft drinks as the <b>largest US beverage category</b> by volume. Sparkling water surged 20%+ in 2017.</p></div>
+    <div class="panel a-red"><h4>Soda slid</h4><p>Soft-drink volume has fallen for <b>12 straight years</b>. Consumers want healthier, lower-calorie options.</p></div>
+    <div class="panel a-amber"><h4>But soda still pays</h4><p>Carbonated soft drinks still hold <b>83.5%</b> of the industry's market capitalization — the cash cow funding the pivot.</p></div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 29 : INTERACTIVE 8 — TREND EXPLORER ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Tool 8 of 9 · Explore</p><h2>Beverage Category Trend Explorer</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content">
+    <div class="tool">
+      <div class="tool-head">
+        <span class="live">Live data · Exhibit 11</span>
+        <span class="hint">Bars are sorted from fastest-growing to declining. Click any category for the strategic takeaway.</span>
+      </div>
+      <div id="trendBars"></div>
+      <div class="insight" id="trendInsight">Green = growing, red = shrinking. The pattern points Coke toward water and ready-to-drink coffee.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 30 : HEADWINDS ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Company · Headwinds</p><h2>Four forces squeezing Coke</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content four center">
+    <div class="panel a-red"><h4>Soda taxes</h4><p>Philadelphia, Seattle, Cook County and more now tax sugary drinks; Mexico's 2014 tax cut soda sales 12%.</p></div>
+    <div class="panel"><h4>Currency &amp; Brexit</h4><p>Coke uses 72 currencies; a weak dollar and Brexit uncertainty drag reported growth.</p></div>
+    <div class="panel a-amber"><h4>Online shopping</h4><p>Impulse buys are ~30% of beverage sales — and e-commerce erodes the checkout-aisle grab.</p></div>
+    <div class="panel"><h4>Health &amp; environment</h4><p>Obesity concern and plastic-waste criticism pressure the core soda business.</p></div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 31 : STRATEGIC OPTIONS ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Company · The road ahead</p><h2>Coke's strategic options</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content two">
+    <ul class="list">
+      <li>Expand globally into markets not yet saturated</li>
+      <li>Develop new, healthier drinks through product development</li>
+      <li>Acquire small rivals to buy revenue growth</li>
+      <li>Keep penetrating the market — reframe soda as a "treat yourself" moment</li>
+      <li>Shift further to smaller cans and package sizes</li>
+    </ul>
+    <ul class="list">
+      <li>Possibly diversify into snacks &amp; foods, as PepsiCo did</li>
+      <li>Push aggressively into fast-growing bottled water</li>
+      <li>Develop natural sweeteners to replace artificial ones</li>
+      <li>Lobby to curb city, county, and state sugar taxes</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= SLIDE 32 : SWOT ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Company · Snapshot</p><h2>Coca-Cola at a glance — SWOT</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content two">
+    <div class="panel a-green">
+      <h4 style="color:var(--green)">Strengths</h4>
+      <ul class="list green"><li>World's largest beverage firm; 21 billion-dollar brands</li><li>Global franchise distribution &amp; unmatched brand equity</li><li>~$4B annual advertising; strong North America profits</li></ul>
+    </div>
+    <div class="panel a-red">
+      <h4 style="color:var(--red)">Weaknesses</h4>
+      <ul class="list red"><li>Revenues declining nearly a decade; heavy soda reliance</li><li>Borrowed to pay dividends; negative retained earnings</li><li>Behind rivals on the healthy-beverage pivot</li></ul>
+    </div>
+    <div class="panel a-orange">
+      <h4 style="color:var(--orange-2)">Opportunities</h4>
+      <ul class="list"><li>Booming bottled &amp; sparkling water, RTD coffee, energy</li><li>Smaller packs, emerging markets, natural sweeteners</li><li>E-commerce, click-and-collect, bundled deals</li></ul>
+    </div>
+    <div class="panel a-amber">
+      <h4 style="color:var(--amber)">Threats</h4>
+      <ul class="list"><li>Spreading soda taxes; obesity &amp; health trends</li><li>Online shopping eroding impulse purchases</li><li>Fierce rivals: PepsiCo, Keurig-Dr Pepper, Monster, Nestlé</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 33 : SECTION TRANSITION → THE REWRITE ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Part 3 · The Rewrite</p></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="hero-wrap">
+    <div>
+      <div class="brand-mark"><span class="brand-dot">✎</span><span>Assignment 2</span></div>
+      <h1>Putting the framework to work</h1>
+      <p class="hero-sub">The task: copy Coke's current vision and mission, then write improved versions using the textbook's guidelines — the 5-of-5 test for vision, all nine components for mission — and explain why each rewrite is stronger.</p>
+      <div class="hero-meta">
+        <span class="pill solid">Evaluate</span>
+        <span class="pill">Rewrite</span>
+        <span class="pill">Justify</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h4>The deliverables</h4>
+      <div class="stat-row">
+        <div class="stat"><b>Vision</b><span>1 sentence, passes the 5-of-5 test</span></div>
+        <div class="stat"><b>Mission</b><span>all 9 components, under 100 words</span></div>
+        <div class="stat"><b>Why</b><span>a clear case that the new beats the old</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 34 : ASSIGNMENT BRIEF ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Rewrite · The task</p><h2>What the assignment asked</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content two center">
+    <div class="panel a-orange">
+      <h3>Step 1 — Vision</h3>
+      <ul class="list"><li>Copy Coca-Cola's current vision statement</li><li>Write a new, improved one following the textbook guidelines</li><li>Explain in a paragraph why the new version is better</li></ul>
+    </div>
+    <div class="panel a-amber">
+      <h3>Step 2 — Mission (purpose)</h3>
+      <ul class="list"><li>Copy Coca-Cola's current mission / purpose statement</li><li>Write a new, improved one that includes all nine components</li><li>Explain why it reflects today's society and tomorrow's needs</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 35 : ORIGINAL VISION ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Rewrite · Vision — before</p><h2>Coke's current vision, evaluated</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content wide-left center">
+    <div class="stmt">
+      "Our vision is to craft the brands and choice of drinks that people love, to refresh them in body &amp; spirit. And done in ways that create a more sustainable business and better shared future that makes a difference in people's lives, communities, and our planet."
+      <small>Coca-Cola — current vision statement</small>
+    </div>
+    <div class="panel">
+      <h4>Against the 5-of-5 test</h4>
+      <ul class="list"><li>Warm and values-driven, but <b>long</b> and runs past one tight sentence</li><li>Doesn't sharply reveal a <b>competitive advantage</b> (uniqueness)</li><li>Light on a clear, futuristic statement of what Coke will <b>become</b></li></ul>
+      <p class="src">Open Tool 1 and select "Coca-Cola (current)" to grade it live.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 36 : IMPROVED VISION ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Rewrite · Vision — after</p><h2>The improved vision</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content center">
+    <div class="stmt" style="border-left-color:var(--green);font-size:clamp(17px,1.7vw,24px)">
+      "To be the global culinary and lifestyle brand that creates memorable dining and social experiences through a fusion of innovative beverages, unique recipes, and creative partnerships."
+      <small style="color:var(--green)">Proposed vision statement</small>
+    </div>
+    <div class="content three" style="padding:0;gap:13px">
+      <div class="panel tight a-green"><h4>Clear &amp; concise</h4><p>One sentence that names what Coke aims to become — a global culinary and lifestyle brand.</p></div>
+      <div class="panel tight a-green"><h4>Unique</h4><p>"Fusion of culture, cuisine, and creativity" stakes out an edge no rival is claiming.</p></div>
+      <div class="panel tight a-green"><h4>Inspiring</h4><p>Renowned chefs and mixologists crafting exclusive Coke-inspired experiences — a vision worth rallying behind.</p></div>
+    </div>
+    <div class="insight"><b>Why it's better:</b> it celebrates the fusion of culture, cuisine, and creativity, and invites collaboration with chefs and mixologists to craft exclusive Coca-Cola-inspired culinary experiences.</div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 37 : ORIGINAL MISSION ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Rewrite · Mission — before</p><h2>Coke's current purpose statement</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content wide-right center">
+    <div class="panel">
+      <h4>What's thin about it</h4>
+      <p>The statement is warm and memorable, but as a <b>nine-component</b> mission it leaves most boxes empty — no customers named, no products, markets, technology, distinctive competence, public image, or employees.</p>
+      <p class="src">"Purpose statement" is just another name for the mission statement.</p>
+    </div>
+    <div class="stmt" style="font-size:clamp(17px,1.8vw,26px)">
+      "The goal of The Coca-Cola Company is to refresh the world and make a difference."
+      <small>Coca-Cola — current mission / purpose statement</small>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 38 : IMPROVED MISSION ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Rewrite · Mission — after</p><h2>The improved mission — all nine components</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content wide-left">
+    <div class="stmt" style="border-left-color:var(--green);font-size:clamp(13px,1.15vw,16px);line-height:1.6">
+      "We are dedicated to refreshing the lives of our global customers, nurturing happiness and memorable experiences <b style="color:var(--green)">(1)</b>. Our diverse beverage portfolio caters to a wide range of tastes and preferences <b style="color:var(--green)">(2)</b>. We proudly serve consumers across the world, respecting local cultures and traditions <b style="color:var(--green)">(3)</b>. We continually embrace cutting-edge technology to stay ahead in the dynamic beverage industry <b style="color:var(--green)">(4)</b>. Our unwavering commitment is to sustainable growth and financial strength <b style="color:var(--green)">(5)</b>. We are guided by values of authenticity, innovation, and ethical responsibility <b style="color:var(--green)">(6)</b>. Our unparalleled ability to connect with consumers emotionally is our key competitive advantage <b style="color:var(--green)">(7)</b>. We actively engage with social, community, and environmental issues <b style="color:var(--green)">(8)</b>. Our employees are cherished as valuable assets — their well-being, growth, and happiness are paramount <b style="color:var(--green)">(9)</b>."
+      <small style="color:var(--green)">Proposed mission statement — every component present</small>
+    </div>
+    <div class="comp-grid" style="grid-template-columns:1fr;gap:7px">
+      <div class="comp on"><span class="dot"></span><b>1 Customers</b></div>
+      <div class="comp on"><span class="dot"></span><b>2 Products</b></div>
+      <div class="comp on"><span class="dot"></span><b>3 Markets</b></div>
+      <div class="comp on"><span class="dot"></span><b>4 Technology</b></div>
+      <div class="comp on"><span class="dot"></span><b>5 Survival/Growth</b></div>
+      <div class="comp on"><span class="dot"></span><b>6 Philosophy</b></div>
+      <div class="comp on"><span class="dot"></span><b>7 Distinctive Competence</b></div>
+      <div class="comp on"><span class="dot"></span><b>8 Public Image</b></div>
+      <div class="comp on"><span class="dot"></span><b>9 Employees</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 39 : INTERACTIVE 9 — MISSION BUILDER ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Tool 9 of 9 · Build it yourself</p><h2>9-Component Mission Builder</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content">
+    <div class="tool">
+      <div class="tool-head">
+        <span class="live">Live builder</span>
+        <span class="hint">Pick a phrase for each component — your mission assembles live below. Watch the counters.</span>
+      </div>
+      <div class="content two" style="padding:0;gap:16px;align-items:start">
+        <div id="buildRows"></div>
+        <div class="grid" style="gap:12px">
+          <div class="build-out" id="buildOut"><span class="ph">Choose phrases on the left to compose a mission statement…</span></div>
+          <div class="meter-row">
+            <div class="meter" id="buildCompMeter"><b>0</b><span>of 9 components</span></div>
+            <div class="meter" id="buildWordMeter"><b>0</b><span>words (target &lt; 100)</span></div>
+          </div>
+          <div class="btn-row">
+            <button class="btn primary" id="buildLoad">Load the assignment's answer</button>
+            <button class="btn ghost" id="buildReset">Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 40 : WHY THE REWRITES WIN ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">The Rewrite · The case</p><h2>Why the new statements win</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content three center">
+    <div class="panel a-green"><h4>Completeness</h4><p>The mission deliberately includes all nine components — customers through employees — so it answers "what is our business?" in full.</p></div>
+    <div class="panel a-green"><h4>Relevance</h4><p>It speaks to today's society while staying true to Coke's philosophy and anticipating the future needs of customers and the planet.</p></div>
+    <div class="panel a-green"><h4>Competitive advantage</h4><p>The vision and mission both lead with a distinctive edge — emotional connection and a culinary-lifestyle identity rivals aren't claiming.</p></div>
+    <div class="insight" style="grid-column:1/-1">Because gaining and sustaining competitive advantage is the essence of strategy, a strong vision and mission don't just describe Coke — they point everyone, from marketers to employees, "on a mission" to make the firm succeed.</div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 41 : KEY TAKEAWAYS ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Wrap-up</p><h2>Five things to carry out of here</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content center">
+    <div class="key-grid">
+      <div class="key-card"><span class="kn">01</span><h4>First, not last</h4><p>Vision and mission are the first step in strategy — and Drucker's "first responsibility of strategists."</p></div>
+      <div class="key-card"><span class="kn">02</span><h4>Two questions</h4><p>Vision asks "what do we want to become?" Mission asks "what is our business?"</p></div>
+      <div class="key-card"><span class="kn">03</span><h4>Two tests</h4><p>Vision must pass 5-of-5; mission must carry all nine components in under 100 words.</p></div>
+      <div class="key-card"><span class="kn">04</span><h4>Coke's moment</h4><p>Falling soda sales and a shifting industry make a sharper vision and mission urgent, not optional.</p></div>
+      <div class="key-card"><span class="kn">05</span><h4>Aim at advantage</h4><p>The best statements lead with distinctive competence — the firm's real competitive edge.</p></div>
+      <div class="key-card" style="background:var(--orange-soft);border-color:rgba(237,112,20,.45)"><span class="kn" style="color:var(--orange-2)">✦</span><h4>The payoff</h4><p>Done well, they create an emotional bond that turns strategy into a shared sense of mission.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SLIDE 42 : REFERENCES ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Sources</p><h2>References</h2></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="content two center">
+    <ul class="ref-list">
+      <li><span class="num-badge">1</span><div><b>David, F. R., David, F. R., &amp; David, M. E.</b> — <i>Strategic Management: A Competitive Advantage Approach, Concepts and Cases,</i> 17th ed. Chapter 2: Business Vision and Mission. Pearson.</div></li>
+      <li><span class="num-badge">2</span><div><b>David, F. R.</b> — The Coca-Cola Company, 2018 (Cohesion Case), in <i>Strategic Management,</i> 17th ed., Chapter 1. Pearson.</div></li>
+    </ul>
+    <ul class="ref-list">
+      <li><span class="num-badge">3</span><div><b>The Coca-Cola Company</b> — Mission, Vision &amp; Values; corporate financial exhibits as reproduced in the Cohesion Case.</div></li>
+      <li><span class="num-badge">4</span><div><b>Bambara, N.</b> — Assignment 2, MGMT 497 (Coca-Cola vision &amp; mission rewrite).</div></li>
+      <li><span class="num-badge">5</span><div><b>Beverage Marketing Corporation</b> — beverage-category growth data (Exhibit 11).</div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= SLIDE 43 : THANK YOU ================= -->
+<section class="slide">
+  <header class="slide-head">
+    <div><p class="kicker">Strategic Management · MGMT 497</p></div>
+    <div class="slide-no"></div>
+  </header>
+  <div class="hero-wrap">
+    <div>
+      <div class="brand-mark"><span class="brand-dot">KO</span><span>Vision &amp; Mission</span></div>
+      <h1>Thank you — questions?</h1>
+      <p class="hero-sub">From the nine components to a rewritten Coca-Cola mission — every concept in this deck was something you could click, grade, and build. Use the arrows or dots below to revisit any tool.</p>
+      <div class="hero-meta">
+        <span class="pill solid">Naomie Bambara</span>
+        <span class="pill">9 interactive tools</span>
+        <span class="pill">43 slides</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h4>Revisit a tool</h4>
+      <div class="stat-row">
+        <div class="stat"><b>Tools 1–5</b><span>the framework: vision, mission, stakeholders, ranking</span></div>
+        <div class="stat"><b>Tools 6–8</b><span>the company: financials, rivals, industry trends</span></div>
+        <div class="stat"><b>Tool 9</b><span>build a nine-component mission of your own</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <style>
+    /* supplementary widget styles (Tool 8 trend bars + selected component) */
+    .trend-list{display:grid;gap:7px;}
+    .trend-row{display:grid;grid-template-columns:210px 1fr 64px;gap:12px;align-items:center;border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(255,255,255,.03);padding:8px 12px;text-align:left;transition:all .18s ease;width:100%;}
+    .trend-row:hover{border-color:var(--orange);}
+    .trend-row.sel{border-color:var(--orange);background:var(--orange-soft);}
+    .trend-name{font-family:var(--ff-disp);font-weight:600;font-size:13px;color:var(--text);}
+    .trend-track{height:14px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden;}
+    .trend-fill{display:block;height:100%;border-radius:99px;transition:width .45s ease;}
+    .trend-fill.pos{background:linear-gradient(90deg,var(--green),#7be0b0);}
+    .trend-fill.neg{background:linear-gradient(90deg,var(--red),#ff9b8f);}
+    .trend-val{font-family:var(--ff-disp);font-weight:700;font-size:14px;text-align:right;}
+    .comp.on.sel{border-color:var(--orange);background:var(--orange-soft);box-shadow:0 0 14px rgba(237,112,20,.25);}
+    @media(max-width:640px){.trend-row{grid-template-columns:120px 1fr 54px;gap:8px;}.trend-name{font-size:11.5px;}}
+  </style>
+
+  <nav class="controls">
+    <button class="nav-btn" id="prev" aria-label="Previous slide">&#8249;</button>
+    <div class="nav-mid">
+      <div class="progress"><span id="progressBar"></span></div>
+      <div class="dots" id="dots"></div>
+    </div>
+    <div class="nav-right">
+      <span class="counter" id="counter">01 / 43</span>
+      <button class="nav-btn" id="next" aria-label="Next slide">&#8250;</button>
+    </div>
+  </nav>
+</div>
+
+<script>
+/* =========================================================================
+   Coca-Cola Vision & Mission — interactive engine (vanilla JS, no libraries)
+   Every module is guarded so one failure never breaks the others.
+   ========================================================================= */
+(function () {
+  "use strict";
+
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  };
+  var on = function (el, ev, fn) { if (el) el.addEventListener(ev, fn); };
+
+  /* ===================================================================
+     NAVIGATION ENGINE
+     =================================================================== */
+  (function nav() {
+    var slides = Array.prototype.slice.call(document.querySelectorAll(".slide"));
+    var total = slides.length;
+    if (!total) return;
+    var dotsBox = $("dots");
+    var counter = $("counter");
+    var bar = $("progressBar");
+    var idx = 0;
+
+    // build dots
+    if (dotsBox) {
+      var frag = "";
+      for (var i = 0; i < total; i++) {
+        frag += '<button class="dot-nav" data-i="' + i + '" aria-label="Go to slide ' + (i + 1) + '"></button>';
+      }
+      dotsBox.innerHTML = frag;
+    }
+    var dotEls = dotsBox ? Array.prototype.slice.call(dotsBox.querySelectorAll(".dot-nav")) : [];
+
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+
+    function render() {
+      for (var i = 0; i < total; i++) {
+        var s = slides[i];
+        if (i === idx) { s.classList.add("active"); s.scrollTop = 0; }
+        else { s.classList.remove("active"); }
+        var no = s.querySelector(".slide-no");
+        if (no) no.textContent = pad(i + 1) + " / " + total;
+      }
+      for (var d = 0; d < dotEls.length; d++) {
+        dotEls[d].classList.toggle("active", d === idx);
+      }
+      if (counter) counter.textContent = pad(idx + 1) + " / " + total;
+      if (bar) bar.style.width = (((idx + 1) / total) * 100).toFixed(2) + "%";
+    }
+
+    function go(n) {
+      idx = Math.max(0, Math.min(total - 1, n));
+      render();
+    }
+    window.__goSlide = go;
+
+    on($("prev"), "click", function () { go(idx - 1); });
+    on($("next"), "click", function () { go(idx + 1); });
+    for (var k = 0; k < dotEls.length; k++) {
+      (function (el) { on(el, "click", function () { go(+el.getAttribute("data-i")); }); })(dotEls[k]);
+    }
+
+    document.addEventListener("keydown", function (e) {
+      var t = e.target;
+      if (t && (/^(INPUT|SELECT|TEXTAREA)$/).test(t.tagName)) return;
+      if (e.key === "ArrowRight" || e.key === "PageDown") { go(idx + 1); e.preventDefault(); }
+      else if (e.key === "ArrowLeft" || e.key === "PageUp") { go(idx - 1); e.preventDefault(); }
+      else if (e.key === " ") { go(idx + 1); e.preventDefault(); }
+      else if (e.key === "Home") { go(0); e.preventDefault(); }
+      else if (e.key === "End") { go(total - 1); e.preventDefault(); }
+    });
+
+    render();
+  })();
+
+  /* ===================================================================
+     TOOL 1 — Vision 5-of-5 Tester  (slide 7)
+     =================================================================== */
+  (function visionTester() {
+    var chips = $("visChips"), stmt = $("visStmt"), grid = $("visCrit"),
+        score = $("visScore"), verdict = $("visVerdict");
+    if (!chips || !grid) return;
+
+    var CRIT = ["Clear", "Futuristic", "Concise", "Unique", "Inspiring"];
+    var CRITDESC = [
+      "Reveals the industry & what the firm strives to become",
+      "Describes a desired future state (≈5-yr horizon)",
+      "One sentence in length",
+      "Reveals the firm's competitive advantage",
+      "Motivates readers to support the firm"
+    ];
+
+    // met = [Clear, Futuristic, Concise, Unique, Inspiring]
+    var DATA = [
+      {
+        name: "Coca-Cola — current",
+        text: "Our vision is to craft the brands and choice of drinks that people love, to refresh them in body & spirit. And done in ways that create a more sustainable business and better shared future that makes a difference in people's lives, communities, and our planet.",
+        met: [true, false, false, false, true],
+        why: [
+          "Names the business — \u201Cbrands and choice of drinks.\u201D",
+          "Largely present-tense; no clear future state or horizon.",
+          "Two long sentences — far past the one-sentence rule.",
+          "Sustainability & refreshment aren't a competitive edge unique to Coke.",
+          "Emotional language: \u201Clove,\u201D \u201Cbody & spirit,\u201D \u201Cmake a difference.\u201D"
+        ]
+      },
+      {
+        name: "Improved Coke (assignment)",
+        text: "To be the global culinary and lifestyle brand that creates memorable dining and social experiences through a fusion of innovative beverages, unique recipes, and creative partnerships.",
+        met: [true, true, true, true, true],
+        why: [
+          "Clearly a \u201Cculinary and lifestyle\u201D beverage brand.",
+          "\u201CTo be the global\u2026 brand\u201D — an aspirational future state.",
+          "A single sentence (longer than Harley, but still one sentence).",
+          "The fusion of beverages, recipes & partnerships is its stated edge.",
+          "\u201CMemorable dining and social experiences\u201D is motivating."
+        ]
+      },
+      {
+        name: "Harley-Davidson",
+        text: "To fulfill dreams through the experiences of motorcycling for all time.",
+        met: [true, true, true, true, true],
+        why: [
+          "Reveals the motorcycling business.",
+          "\u201CFor all time\u201D — enduring & forward-looking.",
+          "One sentence, just 11 words.",
+          "\u201CExperiences of motorcycling\u201D is its competitive advantage.",
+          "\u201CFulfill dreams\u201D is powerfully inspiring."
+        ]
+      },
+      {
+        name: "Starbucks",
+        text: "To be the premier purveyor of the finest coffee in the world while maintaining uncompromising principles as we steadily grow.",
+        met: [true, true, true, true, true],
+        why: [
+          "Clearly the coffee business.",
+          "\u201CAs we steadily grow\u201D points to the future.",
+          "One sentence.",
+          "\u201CPremier purveyor of the finest coffee\u201D claims the edge.",
+          "Aspirational and principled — it inspires."
+        ]
+      },
+      {
+        name: "Instagram",
+        text: "To capture and share the world's moments.",
+        met: [false, false, true, false, false],
+        why: [
+          "Doesn't reveal it's a social/photo-sharing company.",
+          "No future state or horizon.",
+          "One short sentence — this it nails.",
+          "No competitive advantage stated.",
+          "Pleasant but not especially motivating."
+        ]
+      },
+      {
+        name: "Zappos",
+        text: "To deliver happiness to customers, employees, and vendors.",
+        met: [false, false, true, false, false],
+        why: [
+          "Could be any company — no industry shown.",
+          "No future-looking element.",
+          "One concise sentence.",
+          "No unique competitive advantage.",
+          "\u201CHappiness\u201D is warm but generic."
+        ]
+      },
+      {
+        name: "Avon",
+        text: "To be the firm that best understands and satisfies the product and service needs of women globally.",
+        met: [false, false, true, false, true],
+        why: [
+          "Doesn't reveal the beauty/cosmetics industry.",
+          "No clear future state.",
+          "One sentence.",
+          "\u201CUnderstands & satisfies needs\u201D isn't a distinctive edge.",
+          "\u201CBest\u2026 for women globally\u201D has some pull."
+        ]
+      },
+      {
+        name: "Charles Schwab",
+        text: "To help investors help themselves.",
+        met: [true, false, true, false, false],
+        why: [
+          "Reveals the investing business.",
+          "No future state described.",
+          "Very concise — one short sentence.",
+          "No competitive advantage revealed.",
+          "Clever, but light on motivation."
+        ]
+      }
+    ];
+
+    function renderChips() {
+      var h = "";
+      for (var i = 0; i < DATA.length; i++) {
+        h += '<button class="chip" data-i="' + i + '">' + esc(DATA[i].name) + "</button>";
+      }
+      chips.innerHTML = h;
+      Array.prototype.forEach.call(chips.querySelectorAll(".chip"), function (b) {
+        on(b, "click", function () { select(+b.getAttribute("data-i")); });
+      });
+    }
+
+    function select(i) {
+      var d = DATA[i];
+      Array.prototype.forEach.call(chips.querySelectorAll(".chip"), function (b) {
+        b.classList.toggle("active", +b.getAttribute("data-i") === i);
+      });
+      if (stmt) stmt.innerHTML = esc(d.text);
+      var n = 0, g = "";
+      for (var c = 0; c < 5; c++) {
+        var ok = d.met[c]; if (ok) n++;
+        g += '<div class="crit ' + (ok ? "met" : "miss") + '">' +
+             '<div class="ico">' + (ok ? "\u2713" : "\u2715") + "</div>" +
+             "<b>" + (c + 1) + ". " + CRIT[c] + "</b>" +
+             "<span>" + esc(d.why[c]) + "</span></div>";
+      }
+      grid.innerHTML = g;
+      if (score) score.innerHTML = n + "<small>/5</small>";
+      if (verdict) {
+        var msg;
+        if (n === 5) msg = "<b>Exemplary.</b> A 5-of-5 vision — clear, futuristic, concise, unique and inspiring.";
+        else if (n >= 3) msg = "<b>Solid but improvable.</b> Tightening the missing attribute(s) would make it exemplary.";
+        else msg = "<b>Weak by the 5-of-5 test.</b> This is exactly the kind of statement the chapter says to rewrite.";
+        verdict.innerHTML = msg;
+      }
+    }
+
+    renderChips();
+    select(0);
+  })();
+
+  /* ===================================================================
+     TOOL 2 — Mission X-Ray  (slide 11)
+     =================================================================== */
+  (function missionXray() {
+    var chips = $("xrayChips"), stmt = $("xrayStmt"), count = $("xrayCount"),
+        verdict = $("xrayVerdict"), comps = $("xrayComps");
+    if (!chips || !comps) return;
+
+    var NAMES = ["Customers", "Products / services", "Markets", "Technology",
+      "Survival / growth / profit", "Philosophy", "Distinctive competence",
+      "Public image", "Employees"];
+
+    // present[9]; phrase[9] = substring to highlight (or null)
+    var DATA = [
+      {
+        name: "Improved Coke (assignment)",
+        text: "We are dedicated to refreshing the lives of our global customers, nurturing happiness and memorable experiences. Our diverse beverage portfolio caters to a wide range of tastes and preferences, enriching lives. We proudly serve consumers across the world, respecting local cultures and traditions. We continually embrace cutting-edge technology to stay ahead in the dynamic beverage industry. Our unwavering commitment is to sustainable growth and financial strength. We are guided by values of authenticity, innovation, and ethical responsibility, shaping our corporate identity. Our unparalleled ability to connect with consumers emotionally is our key competitive advantage. We actively engage with social, community, and environmental issues, striving for positive impact. Our employees are cherished as valuable assets, and their well-being, growth, and happiness are paramount.",
+        present: [true, true, true, true, true, true, true, true, true],
+        phrase: [
+          "refreshing the lives of our global customers",
+          "diverse beverage portfolio caters to a wide range of tastes and preferences",
+          "serve consumers across the world",
+          "embrace cutting-edge technology",
+          "sustainable growth and financial strength",
+          "values of authenticity, innovation, and ethical responsibility",
+          "connect with consumers emotionally is our key competitive advantage",
+          "social, community, and environmental issues",
+          "employees are cherished as valuable assets"
+        ]
+      },
+      {
+        name: "Charter fishing (textbook 9/9)",
+        text: "Our fleet of fast, clean deep-sea fishing boats offers outdoor enthusiasts an exciting fishing adventure off the coast of North Carolina. Using the latest safety and fish-finding equipment, as well as emission-friendly engines, our friendly captain and first mate are the most experienced in the industry. Our experienced captains and first mates follow the Golden Rule and create lifelong memories, all while charging the lowest possible prices and fostering repeat customers.",
+        present: [true, true, true, true, true, true, true, true, true],
+        phrase: [
+          "outdoor enthusiasts",
+          "fast, clean deep-sea fishing boats",
+          "off the coast of North Carolina",
+          "the latest safety and fish-finding equipment",
+          "charging the lowest possible prices and fostering repeat customers",
+          "follow the Golden Rule",
+          "the most experienced in the industry",
+          "emission-friendly engines",
+          "experienced captains and first mates"
+        ]
+      },
+      {
+        name: "Coca-Cola — current",
+        text: "To refresh the world; to create moments of optimism and happiness; to provide value and make a difference.",
+        present: [false, false, true, false, false, true, false, true, false],
+        phrase: [
+          null, null, "the world", null, null,
+          "moments of optimism and happiness", null, "make a difference", null
+        ]
+      },
+      {
+        name: "Hershey — actual",
+        text: "We bring sweet moments of Hershey happiness to the world every day.",
+        present: [false, true, true, false, false, true, false, false, false],
+        phrase: [
+          null, "sweet moments", "to the world", null, null,
+          "Hershey happiness", null, null, null
+        ]
+      }
+    ];
+
+    var current = 0, activeComp = -1;
+
+    function renderChips() {
+      var h = "";
+      for (var i = 0; i < DATA.length; i++) {
+        h += '<button class="chip" data-i="' + i + '">' + esc(DATA[i].name) + "</button>";
+      }
+      chips.innerHTML = h;
+      Array.prototype.forEach.call(chips.querySelectorAll(".chip"), function (b) {
+        on(b, "click", function () { select(+b.getAttribute("data-i")); });
+      });
+    }
+
+    function paintStmt() {
+      var d = DATA[current];
+      var html = esc(d.text);
+      if (activeComp > -1 && d.present[activeComp] && d.phrase[activeComp]) {
+        var ph = esc(d.phrase[activeComp]);
+        if (html.indexOf(ph) > -1) {
+          html = html.split(ph).join('<mark class="hl">' + ph + "</mark>");
+        }
+      }
+      if (stmt) stmt.innerHTML = html;
+    }
+
+    function paintComps() {
+      var d = DATA[current], h = "";
+      for (var c = 0; c < 9; c++) {
+        var p = d.present[c];
+        if (p) {
+          h += '<button class="comp on' + (activeComp === c ? " sel" : "") +
+               '" data-c="' + c + '"><span class="dot"></span><b>' +
+               esc(NAMES[c]) + '</b><span class="n">' + (c + 1) + "</span></button>";
+        } else {
+          h += '<div class="comp off"><span class="dot"></span><b>' +
+               esc(NAMES[c]) + '</b><span class="n">' + (c + 1) + "</span></div>";
+        }
+      }
+      comps.innerHTML = h;
+      Array.prototype.forEach.call(comps.querySelectorAll(".comp.on"), function (b) {
+        on(b, "click", function () {
+          var c = +b.getAttribute("data-c");
+          activeComp = (activeComp === c ? -1 : c);
+          paintComps(); paintStmt();
+        });
+      });
+    }
+
+    function select(i) {
+      current = i; activeComp = -1;
+      Array.prototype.forEach.call(chips.querySelectorAll(".chip"), function (b) {
+        b.classList.toggle("active", +b.getAttribute("data-i") === i);
+      });
+      var d = DATA[i], n = 0;
+      for (var c = 0; c < 9; c++) if (d.present[c]) n++;
+      if (count) count.innerHTML = n + "<small>/9</small>";
+      if (verdict) {
+        var msg;
+        if (n === 9) msg = "<b>All nine components.</b> Click any green component to highlight where it lives in the text.";
+        else if (n >= 6) msg = "<b>" + n + " of 9.</b> A few components are missing — find them in the dimmed chips below.";
+        else msg = "<b>Only " + n + " of 9.</b> Too thin — the chapter would call this incomplete. Click greens to see what's covered.";
+        verdict.innerHTML = msg;
+      }
+      paintComps(); paintStmt();
+    }
+
+    renderChips();
+    select(0);
+  })();
+
+  /* ===================================================================
+     TOOL 3 — Vision-or-Mission quiz  (slide 12)
+     =================================================================== */
+  (function vmQuiz() {
+    var q = $("quizQ"), aBtn = $("quizA"), bBtn = $("quizB"),
+        fb = $("quizFeedback"), sc = $("quizScore"), prog = $("quizProg"), next = $("quizNext");
+    if (!q || !aBtn || !bBtn) return;
+
+    var Q = [
+      { t: "\u201CWhat do we want to become?\u201D", a: "vision", w: "The defining question of a vision — the dreaming piece." },
+      { t: "\u201CWhat is our business?\u201D", a: "mission", w: "Drucker's question — the mission's reason for being, the doing piece." },
+      { t: "Should be short — preferably a single sentence.", a: "vision", w: "Vision is concise; Harley did it in 11 words." },
+      { t: "Recommended length is under 100 words and includes nine components.", a: "mission", w: "Mission runs longer to cover all nine components." },
+      { t: "\u201CTo fulfill dreams through the experiences of motorcycling for all time.\u201D", a: "vision", w: "Harley-Davidson's vision — the 5-of-5 exemplar." },
+      { t: "\u201COur captains are on a mission to help customers have a great time.\u201D", a: "mission", w: "A component (employees) from a customer perspective — mission territory." },
+      { t: "Is established first and provides the foundation for the other statement.", a: "vision", w: "Vision is set first; the mission builds on it." },
+      { t: "Answers who our customers are, what we sell, and where we compete.", a: "mission", w: "Those are mission components: customers, products, markets." },
+      { t: "\u201CTo refresh the world; to create moments of optimism and happiness.\u201D", a: "mission", w: "Coca-Cola's actual mission (its statement of purpose)." },
+      { t: "\u201CPeople, Portfolio, Partners, Planet, Profit, Productivity.\u201D", a: "vision", w: "Coke's six P's — its actual vision framework." },
+      { t: "Should never contain numbers, dollar amounts, or percentages.", a: "mission", w: "Mission stays broad — no numbers (Characteristic #1)." },
+      { t: "Describes a desired future state to guide long-term change.", a: "vision", w: "Being futuristic is a core vision characteristic." }
+    ];
+
+    var i = 0, right = 0, done = 0, locked = false;
+
+    function show() {
+      locked = false;
+      q.textContent = Q[i].t;
+      aBtn.disabled = false; bBtn.disabled = false;
+      aBtn.className = "choice"; bBtn.className = "choice";
+      fb.className = "feedback";
+      fb.textContent = "Vision or mission? Make your call.";
+      if (prog) prog.style.width = ((done / Q.length) * 100).toFixed(0) + "%";
+      next.textContent = (done >= Q.length ? "Restart \u21BB" : "Skip \u2192");
+    }
+
+    function answer(choice, btn, other) {
+      if (locked) return;
+      locked = true;
+      done++;
+      var correct = Q[i].a;
+      aBtn.disabled = true; bBtn.disabled = true;
+      var hit = (choice === correct);
+      if (hit) right++;
+      btn.classList.add(hit ? "correct" : "wrong");
+      if (!hit) {
+        (correct === "vision" ? aBtn : bBtn).classList.add("correct");
+      }
+      fb.className = "feedback " + (hit ? "correct" : "wrong");
+      fb.textContent = (hit ? "\u2713 Correct — " : "\u2715 It's " + correct + " — ") + Q[i].w;
+      if (sc) sc.textContent = right + " / " + done;
+      if (prog) prog.style.width = ((done / Q.length) * 100).toFixed(0) + "%";
+      next.textContent = (done >= Q.length ? "Restart \u21BB" : "Next \u2192");
+    }
+
+    on(aBtn, "click", function () { answer("vision", aBtn, bBtn); });
+    on(bBtn, "click", function () { answer("mission", bBtn, aBtn); });
+    on(next, "click", function () {
+      if (done >= Q.length && locked) { i = 0; right = 0; done = 0; if (sc) sc.textContent = "0 / 0"; show(); return; }
+      i = (i + 1) % Q.length;
+      show();
+    });
+
+    if (sc) sc.textContent = "0 / 0";
+    show();
+  })();
+
+  /* ===================================================================
+     TOOL 4 — Stakeholder Map  (slide 15)
+     =================================================================== */
+  (function stakeMap() {
+    var svgBox = $("stakeSvg"), info = $("stakeInfo");
+    if (!svgBox) return;
+
+    var S = [
+      { n: "Customers", claim: "Quality drinks, fair prices, safety and honest marketing.", conflict: "Lower prices squeeze the margins that stockholders count on." },
+      { n: "Employees", claim: "Fair wages, job security, growth and a safe workplace.", conflict: "Higher pay and benefits reduce the short-term profit shareholders want." },
+      { n: "Stockholders", claim: "Profitability and a sustained return — Coke targets ~5%/yr growth.", conflict: "Maximizing profit collides with the public's call for social responsibility." },
+      { n: "General public", claim: "Social responsibility: clean air & water, less plastic, strong communities.", conflict: "Sustainability spending (World Without Waste) competes with returns." },
+      { n: "Suppliers", claim: "Reliable, long-term, profitable partnerships (Coke's franchise model).", conflict: "Squeezing supplier costs to protect margins strains those partners." },
+      { n: "Governments", claim: "Taxes paid, laws followed, jobs created.", conflict: "Soda taxes raise prices and dampen the volume growth investors expect." },
+      { n: "Creditors", claim: "Debt repaid on time and a sound balance sheet.", conflict: "Borrowing to pay dividends (as Coke did in 2017) raises creditor risk." },
+      { n: "Environment", claim: "Less packaging waste and a smaller ecological footprint.", conflict: "110M plastic bottles a year drew criticism; fixes cost money." }
+    ];
+
+    var W = 480, H = 340, cx = 240, cy = 170, R = 120;
+    var sel = -1;
+
+    function pos(i) {
+      var ang = (-90 + i * (360 / S.length)) * Math.PI / 180;
+      return { x: cx + R * Math.cos(ang), y: cy + R * Math.sin(ang),
+               lx: cx + (R + 38) * Math.cos(ang), ly: cy + (R + 38) * Math.sin(ang) };
+    }
+
+    function draw() {
+      var s = '<svg viewBox="0 0 ' + W + " " + H + '" width="100%" role="img" aria-label="Stakeholder map">';
+      // connectors
+      for (var i = 0; i < S.length; i++) {
+        var p = pos(i);
+        s += '<line x1="' + cx + '" y1="' + cy + '" x2="' + p.x.toFixed(1) + '" y2="' + p.y.toFixed(1) +
+             '" stroke="' + (i === sel ? "var(--orange)" : "var(--line-2)") + '" stroke-width="' + (i === sel ? 2 : 1) + '"/>';
+      }
+      // center
+      s += '<circle cx="' + cx + '" cy="' + cy + '" r="46" fill="var(--orange-soft)" stroke="var(--orange)" stroke-width="1.5"/>';
+      s += '<text x="' + cx + '" y="' + (cy - 4) + '" text-anchor="middle" fill="var(--orange-2)" font-family="var(--ff-disp)" font-weight="700" font-size="15">MISSION</text>';
+      s += '<text x="' + cx + '" y="' + (cy + 14) + '" text-anchor="middle" fill="var(--soft)" font-size="9.5">reconciles all</text>';
+      // nodes
+      for (var j = 0; j < S.length; j++) {
+        var q = pos(j), isSel = (j === sel);
+        s += '<g class="stake-node" data-i="' + j + '">';
+        s += '<circle cx="' + q.x.toFixed(1) + '" cy="' + q.y.toFixed(1) + '" r="24" fill="' +
+             (isSel ? "var(--orange-soft)" : "rgba(255,255,255,.05)") + '" stroke="' +
+             (isSel ? "var(--orange)" : "var(--line-2)") + '" stroke-width="' + (isSel ? 2 : 1) + '"/>';
+        s += '<text x="' + q.x.toFixed(1) + '" y="' + (q.y + 4).toFixed(1) + '" text-anchor="middle" fill="' +
+             (isSel ? "var(--orange-2)" : "var(--soft)") + '" font-family="var(--ff-disp)" font-weight="700" font-size="13">' + (j + 1) + "</text>";
+        var anchor = q.lx < cx - 8 ? "end" : (q.lx > cx + 8 ? "start" : "middle");
+        s += '<text x="' + q.lx.toFixed(1) + '" y="' + (q.ly + 3).toFixed(1) + '" text-anchor="' + anchor + '" fill="' +
+             (isSel ? "var(--text)" : "var(--muted)") + '" font-size="11" font-weight="600">' + esc(S[j].n) + "</text>";
+        s += "</g>";
+      }
+      s += "</svg>";
+      svgBox.innerHTML = s;
+      Array.prototype.forEach.call(svgBox.querySelectorAll(".stake-node"), function (g) {
+        on(g, "click", function () { select(+g.getAttribute("data-i")); });
+      });
+    }
+
+    function select(i) {
+      sel = i;
+      draw();
+      if (info) {
+        var d = S[i];
+        info.innerHTML = '<h4>' + esc(d.n) + "</h4>" +
+          '<div class="claim"><b>Their claim:</b> ' + esc(d.claim) + "</div>" +
+          '<div class="conflict"><b>Where it conflicts:</b> ' + esc(d.conflict) + "</div>";
+      }
+    }
+
+    draw();
+    if (info) {
+      info.innerHTML = '<h4>Reconciling stakeholders</h4>' +
+        '<div class="claim">A mission must be <b>reconciliatory</b> — broad enough to appeal to every group with a stake in the firm.</div>' +
+        '<div class="conflict">Click any of the eight stakeholders to see what it wants and which rival claim it collides with.</div>';
+    }
+  })();
+
+  /* ===================================================================
+     TOOL 5 — Rank the Top 3 components  (slide 18, Exercise 2F)
+     =================================================================== */
+  (function rankTop3() {
+    var list = $("rankList"), reveal = $("rankReveal"), reset = $("rankReset"), result = $("rankResult");
+    if (!list) return;
+
+    var C = [
+      { n: "Customers", w: "Who we serve" },
+      { n: "Products / services", w: "What we sell" },
+      { n: "Markets", w: "Where we compete" },
+      { n: "Technology", w: "Are we current?" },
+      { n: "Survival / growth / profit", w: "Financial soundness" },
+      { n: "Philosophy", w: "Beliefs, values, ethics" },
+      { n: "Distinctive competence", w: "Our competitive advantage" },
+      { n: "Public image", w: "Social & environmental concern" },
+      { n: "Employees", w: "Our people as an asset" }
+    ];
+    // authors' ranking: #1 Distinctive competence(6) #2 Customers(0) #3 Philosophy(5)
+    var AUTH = [6, 0, 5];
+    var AUTHWHY = {
+      6: "Authors' #1 — it's what wins and keeps customers.",
+      0: "Authors' #2 — Drucker: the firm exists to create a customer.",
+      5: "Authors' #3 — values give the firm its enduring identity."
+    };
+
+    var picks = [], revealed = false;
+
+    function render() {
+      var h = "";
+      for (var i = 0; i < C.length; i++) {
+        var pi = picks.indexOf(i);
+        var cls = "rank-item";
+        var badge = "";
+        if (revealed) {
+          var ai = AUTH.indexOf(i);
+          if (ai > -1) { cls += " correct"; badge = (ai + 1); }
+          else { badge = pi > -1 ? (pi + 1) : ""; }
+        } else {
+          if (pi > -1) { cls += " picked"; badge = (pi + 1); }
+        }
+        var why = (revealed && AUTH.indexOf(i) > -1) ? AUTHWHY[i] : C[i].w;
+        h += '<div class="' + cls + '" data-i="' + i + '">' +
+             '<span class="rank-pos">' + (badge === "" ? "&middot;" : badge) + "</span>" +
+             '<span class="rank-name">' + esc(C[i].n) + "</span>" +
+             '<span class="rank-why">' + esc(why) + "</span></div>";
+      }
+      list.innerHTML = h;
+      if (!revealed) {
+        Array.prototype.forEach.call(list.querySelectorAll(".rank-item"), function (el) {
+          on(el, "click", function () {
+            var i = +el.getAttribute("data-i");
+            var at = picks.indexOf(i);
+            if (at > -1) picks.splice(at, 1);
+            else if (picks.length < 3) picks.push(i);
+            updateHint();
+            render();
+          });
+        });
+      }
+    }
+
+    function updateHint() {
+      if (!result) return;
+      if (revealed) return;
+      result.textContent = picks.length === 0
+        ? "Tap three components in priority order (1 = most important)."
+        : "Picked " + picks.length + " of 3" + (picks.length === 3 ? " — now reveal the experts." : "\u2026");
+    }
+
+    on(reveal, "click", function () {
+      revealed = true;
+      var matches = 0;
+      for (var p = 0; p < 3; p++) if (picks[p] === AUTH[p]) matches++;
+      render();
+      if (result) {
+        result.innerHTML = "Experts rank <b>Distinctive competence \u203A Customers \u203A Philosophy</b>. " +
+          "You matched <b>" + matches + " of 3</b> in the exact position.";
+      }
+    });
+    on(reset, "click", function () {
+      picks = []; revealed = false;
+      render(); updateHint();
+    });
+
+    render(); updateHint();
+  })();
+
+  /* ===================================================================
+     Shared SVG bar-chart helper (vertical paired/grouped bars)
+     bars = [{label, value, color, sub}], opts {w,h,unit,fmt}
+     =================================================================== */
+  function barChart(bars, opts) {
+    opts = opts || {};
+    var w = opts.w || 420, h = opts.h || 240;
+    var padTop = 46, padBottom = 46, baseY = h - padBottom;
+    var areaH = baseY - padTop;
+    var max = 0;
+    bars.forEach(function (b) { if (Math.abs(b.value) > max) max = Math.abs(b.value); });
+    if (max <= 0) max = 1;
+    var fmt = opts.fmt || function (v) { return v; };
+    var n = bars.length;
+    var slot = w / n;
+    var bw = Math.min(96, slot * 0.5);
+    var s = '<svg viewBox="0 0 ' + w + " " + h + '" width="100%" role="img" aria-label="bar chart">';
+    // baseline
+    s += '<line class="grid-line" x1="0" y1="' + baseY + '" x2="' + w + '" y2="' + baseY + '"/>';
+    for (var i = 0; i < n; i++) {
+      var b = bars[i];
+      var cx = slot * i + slot / 2;
+      var bh = (Math.abs(b.value) / max) * areaH;
+      var y = baseY - bh;
+      s += '<rect x="' + (cx - bw / 2).toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + bw.toFixed(1) +
+           '" height="' + bh.toFixed(1) + '" rx="6" fill="' + b.color + '"/>';
+      s += '<text class="val-txt" x="' + cx.toFixed(1) + '" y="' + (y - 9).toFixed(1) + '" text-anchor="middle">' + esc(fmt(b.value)) + "</text>";
+      s += '<text class="axis-txt name" x="' + cx.toFixed(1) + '" y="' + (baseY + 19).toFixed(1) + '" text-anchor="middle">' + esc(b.label) + "</text>";
+      if (b.sub) s += '<text class="axis-txt" x="' + cx.toFixed(1) + '" y="' + (baseY + 35).toFixed(1) + '" text-anchor="middle">' + esc(b.sub) + "</text>";
+    }
+    s += "</svg>";
+    return s;
+  }
+
+  /* ===================================================================
+     TOOL 6 — Income-Statement Explorer  (slide 24, Exhibit 1)
+     =================================================================== */
+  (function finExplorer() {
+    var chips = $("finChips"), chart = $("finChart"), insight = $("finInsight");
+    if (!chips || !chart) return;
+
+    var M = [
+      { k: "Revenues", a: 41863, b: 35410, p: -15.41, i: "Top line fell 15.4% — the headline behind the \u201Crumblings\u201D inside Coke." },
+      { k: "Cost of Goods Sold", a: 16465, b: 13256, p: -19.49, i: "Costs fell faster than revenue (-19.5%) — a small bright spot." },
+      { k: "Gross Profit", a: 25398, b: 22154, p: -12.77, i: "Down 12.8% — still shrinking despite lower input costs." },
+      { k: "Operating Expenses", a: 16772, b: 14653, p: -12.63, i: "Cut 12.6% as the company tightened its spending." },
+      { k: "EBIT", a: 8626, b: 7501, p: -13.04, i: "Operating profit down 13% — the core business earned less." },
+      { k: "Interest Expense", a: 490, b: 759, p: 54.90, i: "Up 54.9% — Coke borrowed more, partly to fund dividends." },
+      { k: "EBT", a: 8136, b: 6742, p: -17.13, i: "Pre-tax profit down 17.1%." },
+      { k: "Tax", a: 1586, b: 5560, p: 250.57, i: "Up 250%! A one-time charge from the 2017 federal tax law on offshore earnings." },
+      { k: "Net Income", a: 6527, b: 1248, p: -80.88, i: "The shocker: down 80.9%. Coke paid $5B in dividends on just $1.28B of profit." }
+    ];
+
+    var GREY = "rgba(255,255,255,.20)";
+    function money(v) { return "$" + v.toLocaleString("en-US"); }
+
+    function renderChips() {
+      var h = "";
+      for (var i = 0; i < M.length; i++) h += '<button class="chip" data-i="' + i + '">' + esc(M[i].k) + "</button>";
+      chips.innerHTML = h;
+      Array.prototype.forEach.call(chips.querySelectorAll(".chip"), function (bb) {
+        on(bb, "click", function () { select(+bb.getAttribute("data-i")); });
+      });
+    }
+
+    function select(i) {
+      var m = M[i];
+      Array.prototype.forEach.call(chips.querySelectorAll(".chip"), function (bb) {
+        bb.classList.toggle("active", +bb.getAttribute("data-i") === i);
+      });
+      var up = m.b >= m.a;
+      var col = up ? "var(--green)" : "var(--red)";
+      chart.innerHTML = barChart([
+        { label: "2016", value: m.a, color: GREY },
+        { label: "2017", value: m.b, color: col }
+      ], { w: 420, h: 240, fmt: money });
+      if (insight) {
+        var arrow = up ? '<span class="up">\u25B2 +' + m.p + "%</span>" : '<span class="down">\u25BC ' + m.p + "%</span>";
+        insight.innerHTML = "<b>" + esc(m.k) + ":</b> " + arrow + " &nbsp; " + esc(m.i);
+      }
+    }
+
+    renderChips();
+    select(0);
+  })();
+
+  /* ===================================================================
+     TOOL 7 — Rivals Dashboard  (slide 27, Exhibit 10)
+     =================================================================== */
+  (function rivals() {
+    var chips = $("rivChips"), chart = $("rivChart"), insight = $("rivInsight");
+    if (!chips || !chart) return;
+
+    // leader index: 0=Coke 1=DrPepper 2=PepsiCo
+    var M = [
+      { k: "Market Cap", u: "B", v: [197, 17, 167], pre: "$", lead: 0, i: "Coke is worth 11\u00D7 Dr Pepper and ~18% more than PepsiCo by market value." },
+      { k: "Revenue", u: "B", v: [41.8, 6.6, 63.5], pre: "$", lead: 2, i: "PepsiCo earns far more revenue — most of it from snacks (Frito-Lay), not drinks." },
+      { k: "Employees", u: "", v: [100300, 20000, 264000], pre: "", lead: 2, i: "PepsiCo employs 264k vs Coke's 100k — a snack empire is labor-heavy." },
+      { k: "EBITDA", u: "B", v: [10.9, 1.6, 12.6], pre: "$", lead: 2, i: "PepsiCo's cash earnings edge out Coke's; Dr Pepper is a fraction of both." },
+      { k: "Profit Margin", u: "%", v: [10.68, 11.73, 10.97], pre: "", lead: 1, i: "Dr Pepper keeps the most profit per dollar of sales — small but efficient." },
+      { k: "Operating Margin", u: "%", v: [24.14, 20.73, 16.4], pre: "", lead: 0, i: "Coke wins here — its concentrate/franchise model is hugely margin-rich (24%)." },
+      { k: "ROA", u: "%", v: [6.23, 9.09, 8.56], pre: "", lead: 1, i: "Dr Pepper sweats its assets hardest; Coke's heavy asset base drags its ROA." },
+      { k: "EPS", u: "", v: [0.95, 4.17, 4.84], pre: "$", lead: 2, i: "PepsiCo and Dr Pepper post far higher EPS than Coke's $0.95." }
+    ];
+    var FIRMS = ["Coke", "Dr Pepper", "PepsiCo"];
+
+    function fmtFactory(m) {
+      return function (v) {
+        var s = m.pre + (m.u === "" ? v.toLocaleString("en-US") : v) + (m.u === "%" ? "%" : m.u === "B" ? "B" : "");
+        return s;
+      };
+    }
+
+    function renderChips() {
+      var h = "";
+      for (var i = 0; i < M.length; i++) h += '<button class="chip" data-i="' + i + '">' + esc(M[i].k) + "</button>";
+      chips.innerHTML = h;
+      Array.prototype.forEach.call(chips.querySelectorAll(".chip"), function (bb) {
+        on(bb, "click", function () { select(+bb.getAttribute("data-i")); });
+      });
+    }
+
+    function select(i) {
+      var m = M[i];
+      Array.prototype.forEach.call(chips.querySelectorAll(".chip"), function (bb) {
+        bb.classList.toggle("active", +bb.getAttribute("data-i") === i);
+      });
+      var bars = [];
+      for (var f = 0; f < 3; f++) {
+        bars.push({
+          label: FIRMS[f],
+          value: m.v[f],
+          color: f === m.lead ? "var(--orange)" : "rgba(255,255,255,.16)"
+        });
+      }
+      chart.innerHTML = barChart(bars, { w: 460, h: 240, fmt: fmtFactory(m) });
+      if (insight) insight.innerHTML = "<b>" + esc(m.k) + ":</b> " + esc(m.i);
+    }
+
+    renderChips();
+    select(0);
+  })();
+
+  /* ===================================================================
+     TOOL 8 — Beverage Trend Explorer  (slide 29, Exhibit 11)
+     =================================================================== */
+  (function trends() {
+    var box = $("trendBars"), insight = $("trendInsight");
+    if (!box) return;
+
+    var T = [
+      { n: "Flavored & Enhanced Water", v: 12.3, i: "Fastest grower (+12.3%). Coke's Dasani & Smartwater and its \u201Cpush into water\u201D strategy target exactly this." },
+      { n: "Ready-to-Drink Coffee", v: 11.0, i: "+11% — why Keurig bought Dr Pepper, and a gap Coke fills with Georgia & Gold Peak." },
+      { n: "Bottled Water", v: 8.6, i: "+8.6%. In 2016 bottled water passed soda as the #1 US category by volume." },
+      { n: "Energy Drinks", v: 4.8, i: "+4.8%. Coke owns 16.7% of Monster and swapped its energy brands to them in 2017." },
+      { n: "Sports Drinks", v: 3.9, i: "+3.9%. Powerade competes here against Gatorade's commanding share." },
+      { n: "Ready-to-Drink Tea", v: 3.1, i: "+3.1%. Honest Tea, Gold Peak and FUZE ride steady, healthier growth." },
+      { n: "Carbonated Soft Drinks", v: -0.8, i: "-0.8%, down 12 straight years — yet still 83.5% of the industry's market cap." },
+      { n: "Fruit Drinks", v: -1.4, i: "-1.4%. Sugary juice slides with the health shift; Minute Maid feels it." }
+    ];
+
+    var max = 12.3, sel = -1;
+
+    function render() {
+      var h = '<div class="trend-list">';
+      for (var i = 0; i < T.length; i++) {
+        var t = T[i], posv = t.v >= 0;
+        var pct = (Math.abs(t.v) / max) * 100;
+        h += '<button class="trend-row' + (i === sel ? " sel" : "") + '" data-i="' + i + '">' +
+             '<span class="trend-name">' + esc(t.n) + "</span>" +
+             '<span class="trend-track"><span class="trend-fill ' + (posv ? "pos" : "neg") +
+             '" style="width:' + pct.toFixed(1) + '%"></span></span>' +
+             '<span class="trend-val ' + (posv ? "up" : "down") + '">' + (posv ? "+" : "") + t.v + "%</span>" +
+             "</button>";
+      }
+      h += "</div>";
+      box.innerHTML = h;
+      Array.prototype.forEach.call(box.querySelectorAll(".trend-row"), function (el) {
+        on(el, "click", function () { select(+el.getAttribute("data-i")); });
+      });
+    }
+
+    function select(i) {
+      sel = i; render();
+      if (insight) {
+        var posv = T[i].v >= 0;
+        insight.innerHTML = '<b>' + esc(T[i].n) + " " + (posv ? '<span class="up">+' + T[i].v : '<span class="down">' + T[i].v) +
+          "%</span>:</b> " + esc(T[i].i);
+      }
+    }
+
+    render();
+  })();
+
+  /* ===================================================================
+     TOOL 9 — Mission Builder  (slide 39)
+     =================================================================== */
+  (function builder() {
+    var rows = $("buildRows"), out = $("buildOut"),
+        cMeter = $("buildCompMeter"), wMeter = $("buildWordMeter"),
+        loadBtn = $("buildLoad"), resetBtn = $("buildReset");
+    if (!rows) return;
+
+    // each component: short key letter + options (index 1 = the assignment's answer)
+    var COMP = [
+      { k: "1", lab: "Customers", opt: [
+        "We are dedicated to refreshing the lives of our global customers.",
+        "We serve everyday families and on-the-go consumers everywhere.",
+        "We exist to delight soft-drink lovers of every generation." ] },
+      { k: "2", lab: "Products", opt: [
+        "Our diverse beverage portfolio caters to a wide range of tastes and preferences.",
+        "We offer sparkling soft drinks, waters, juices, teas and coffees.",
+        "We craft over 500 refreshing brands for every occasion." ] },
+      { k: "3", lab: "Markets", opt: [
+        "We proudly serve consumers across the world, respecting local cultures.",
+        "We operate in more than 200 countries on six continents.",
+        "From Atlanta to Asia Pacific, we meet customers in every market." ] },
+      { k: "4", lab: "Technology", opt: [
+        "We continually embrace cutting-edge technology to stay ahead.",
+        "We use data analytics and modern bottling to serve customers better.",
+        "We invest in R&D to develop natural sweeteners and new flavors." ] },
+      { k: "5", lab: "Survival / growth", opt: [
+        "Our unwavering commitment is to sustainable growth and financial strength.",
+        "We pursue steady, profitable growth for our shareowners.",
+        "We aim to grow revenue responsibly year after year." ] },
+      { k: "6", lab: "Philosophy", opt: [
+        "We are guided by values of authenticity, innovation, and ethical responsibility.",
+        "We believe good ethics is good business in all we do.",
+        "Integrity, collaboration and passion guide every decision." ] },
+      { k: "7", lab: "Distinctive competence", opt: [
+        "Our unparalleled ability to connect with consumers emotionally is our key competitive advantage.",
+        "The world's most valuable beverage brand is our edge.",
+        "Our unmatched global distribution network sets us apart." ] },
+      { k: "8", lab: "Public image", opt: [
+        "We actively engage with social, community and environmental issues.",
+        "Through World Without Waste we are cutting plastic and protecting the planet.",
+        "We give back to every community where we operate." ] },
+      { k: "9", lab: "Employees", opt: [
+        "Our employees are cherished as valuable assets; their well-being and growth are paramount.",
+        "Our people are our greatest strength and we invest in them.",
+        "We foster a diverse, inspiring workplace for our teams." ] }
+    ];
+
+    function build() {
+      var h = "";
+      for (var i = 0; i < COMP.length; i++) {
+        var c = COMP[i];
+        h += '<div class="build-row">' +
+             '<div class="build-lab"><span class="k">' + c.k + "</span>" + esc(c.lab) + "</div>" +
+             '<select class="build-sel styled" data-i="' + i + '">' +
+             '<option value="">\u2014 choose a phrase \u2014</option>';
+        for (var o = 0; o < c.opt.length; o++) {
+          h += '<option value="' + o + '">' + esc(c.opt[o]) + "</option>";
+        }
+        h += "</select></div>";
+      }
+      rows.innerHTML = h;
+      Array.prototype.forEach.call(rows.querySelectorAll("select"), function (sel) {
+        on(sel, "change", update);
+      });
+    }
+
+    function update() {
+      var parts = [], count = 0;
+      Array.prototype.forEach.call(rows.querySelectorAll("select"), function (sel) {
+        var i = +sel.getAttribute("data-i");
+        var v = sel.value;
+        if (v !== "") { parts.push(COMP[i].opt[+v]); count++; }
+      });
+      var text = parts.join(" ");
+      if (out) {
+        out.innerHTML = text ? esc(text) : '<span class="ph">Choose phrases on the left to compose a mission statement\u2026</span>';
+      }
+      var words = text ? text.split(/\s+/).filter(Boolean).length : 0;
+      if (cMeter) {
+        cMeter.innerHTML = "<b>" + count + "</b><span>of 9 components</span>";
+        cMeter.classList.toggle("ok", count === 9);
+      }
+      if (wMeter) {
+        wMeter.innerHTML = "<b>" + words + "</b><span>words (target &lt; 100)</span>";
+        wMeter.classList.toggle("warn", words >= 100);
+      }
+    }
+
+    on(loadBtn, "click", function () {
+      Array.prototype.forEach.call(rows.querySelectorAll("select"), function (sel) {
+        sel.value = "0"; // index 0 of options-after-blank = the assignment's answer
+      });
+      update();
+    });
+    on(resetBtn, "click", function () {
+      Array.prototype.forEach.call(rows.querySelectorAll("select"), function (sel) { sel.value = ""; });
+      update();
+    });
+
+    build();
+    update();
+  })();
+
+})();
+
+</script>
+</body>
+</html>
